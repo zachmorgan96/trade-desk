@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T16:38:15.568627-05:00",
+ "updated": "2026-11-30T18:27:59.827436-05:00",
  "source": "Yahoo Finance 5-minute and daily bars; lessons by the close review",
  "types": {
   "trend-up": "Rally all day",
@@ -638,18 +638,18 @@
      "open": 731.83,
      "high": 735.74,
      "low": 728.83,
-     "close": 732.08,
+     "close": 732.05,
      "prevClose": 728.32,
-     "change": 0.516,
-     "openToClose": 0.034,
+     "change": 0.513,
+     "openToClose": 0.031,
      "rangePct": 0.949,
      "usualRangePct": 1.878,
      "rangeVsUsual": 0.51,
      "closeLocation": 0.47,
      "highAt": "15:50",
      "lowAt": "10:30",
-     "vwapCrosses": 6,
-     "pctAboveVwapAfter10": 82
+     "vwapCrosses": 8,
+     "pctAboveVwapAfter10": 81
     },
     "expectedMovePct": 1.5,
     "actualMoveVsExpected": 0.34,
@@ -705,7 +705,7 @@
        "last": 654.88,
        "vsOpen": -0.137,
        "vsPrevClose": 0.598,
-       "vwap": 656.25,
+       "vwap": 656.3,
        "aboveVwap": false,
        "vwapCrosses": 3
       },
@@ -724,8 +724,8 @@
        "vsPrevClose": -2.352
       },
       "oil": {
-       "last": 83.99,
-       "vsPrevClose": 1.095
+       "last": 84.0,
+       "vsPrevClose": 1.107
       },
       "tnx": {
        "last": 4.972,
@@ -740,7 +740,7 @@
        "last": 730.54,
        "vsOpen": -0.176,
        "vsPrevClose": 0.305,
-       "vwap": 731.61,
+       "vwap": 731.33,
        "aboveVwap": false,
        "vwapCrosses": 2
       },
@@ -748,7 +748,7 @@
        "last": 655.3,
        "vsOpen": -0.073,
        "vsPrevClose": 0.662,
-       "vwap": 655.3,
+       "vwap": 655.5,
        "aboveVwap": false,
        "vwapCrosses": 5
       },
@@ -781,7 +781,7 @@
       "gapFilled": false
      }
     },
-    "summary": "Chop. SPY closed +0.52% on the day (+0.03% from the open). High-to-low it moved 0.95%, a smaller range than usual (0.5x the last 20 days). It broke the first 30 minutes' range down at 10:15 and that break did not hold. It crossed VWAP 6 times (lots of crossing is a chop sign).",
+    "summary": "Chop. SPY closed +0.51% on the day (+0.03% from the open). High-to-low it moved 0.95%, a smaller range than usual (0.5x the last 20 days). It broke the first 30 minutes' range down at 10:15 and that break did not hold. It crossed VWAP 8 times (lots of crossing is a chop sign).",
     "usEvents": []
    },
    "written": {
@@ -870,12 +870,12 @@
       "target": "Puts side: 654.44 (gap edge), then 646.95; calls side: extends above 684.50",
       "ticker": "MU",
       "family": "Gap fill",
-      "open": 675.16,
+      "open": 675.49,
       "high": 703.5,
       "low": 669.84,
       "close": 690.58,
-      "openToClose": 2.28,
-      "gapPct": 4.36,
+      "openToClose": 2.23,
+      "gapPct": 4.41,
       "gapFilled": false,
       "breaks": [
        {
@@ -902,12 +902,12 @@
       "target": "Puts side: 145.39, then 141.17 (last week's low); calls side: 151.87-151.98",
       "ticker": "NVDA",
       "family": "Premarket level break",
-      "open": 148.71,
+      "open": 147.34,
       "high": 153.47,
-      "low": 147.33,
+      "low": 146.88,
       "close": 152.37,
-      "openToClose": 2.46,
-      "gapPct": -1.18,
+      "openToClose": 3.41,
+      "gapPct": -2.09,
       "gapFilled": true,
       "gapFilledAt": "11:45",
       "breaks": [
@@ -982,7 +982,7 @@
       "change": -0.82
      }
     ],
-    "graded": "2026-11-30T16:36:28.010153-05:00"
+    "graded": "2026-11-30T18:27:58.566993-05:00"
    }
   },
   {
@@ -1362,7 +1362,7 @@
       "change": -4.75
      }
     ],
-    "graded": "2026-11-30T16:36:30.022094-05:00"
+    "graded": "2026-11-30T18:27:59.823763-05:00"
    }
   },
   {
@@ -1760,7 +1760,7 @@
       "change": 5.9
      }
     ],
-    "graded": "2026-11-30T16:36:30.020761-05:00"
+    "graded": "2026-11-30T18:27:59.822985-05:00"
    }
   },
   {
@@ -2553,7 +2553,7 @@
       "change": -12.73
      }
     ],
-    "graded": "2026-11-30T16:36:30.019144-05:00"
+    "graded": "2026-11-30T18:27:59.821798-05:00"
    }
   },
   {
@@ -2978,7 +2978,7 @@
       "change": 18.84
      }
     ],
-    "graded": "2026-11-30T16:36:29.453461-05:00"
+    "graded": "2026-11-30T18:27:59.447443-05:00"
    }
   },
   {
@@ -7258,7 +7258,7 @@
       "change": 7.41
      }
     ],
-    "graded": "2026-11-30T16:36:29.241678-05:00"
+    "graded": "2026-11-30T18:27:59.329166-05:00"
    }
   },
   {
@@ -7645,7 +7645,7 @@
       "change": -10.76
      }
     ],
-    "graded": "2026-11-30T16:36:29.239201-05:00"
+    "graded": "2026-11-30T18:27:59.327387-05:00"
    }
   },
   {
@@ -8031,7 +8031,7 @@
       "change": -8.37
      }
     ],
-    "graded": "2026-11-30T16:36:28.764222-05:00"
+    "graded": "2026-11-30T18:27:58.980984-05:00"
    }
   },
   {
