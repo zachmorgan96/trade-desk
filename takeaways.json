@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T20:25:00.447992-05:00",
+ "updated": "2026-12-01T04:59:41.971206-05:00",
  "source": "Yahoo Finance 5-minute and daily bars; lessons by the close review",
  "types": {
   "trend-up": "Rally all day",
@@ -285,32 +285,32 @@
    }
   ],
   "swing": {
-   "confirmed": 14,
+   "confirmed": 15,
    "invalidated": 24,
-   "waiting": 7,
+   "waiting": 6,
    "expired": 0
   },
   "swingIdeas": {
    "ideas": 34,
    "listings": 45,
-   "confirmed": 12,
+   "confirmed": 13,
    "invalidated": 17,
-   "waiting": 5,
+   "waiting": 4,
    "expired": 0,
    "worked": 3,
    "failed": 5,
-   "open": 3,
+   "open": 4,
    "families": [
     {
      "ideas": 15,
      "listings": 20,
-     "confirmed": 3,
+     "confirmed": 4,
      "invalidated": 9,
-     "waiting": 3,
+     "waiting": 2,
      "expired": 0,
      "worked": 0,
      "failed": 1,
-     "open": 2,
+     "open": 3,
      "family": "Post-earnings drift"
     },
     {
@@ -438,24 +438,24 @@
     "swingIdeas": {
      "ideas": 9,
      "listings": 11,
-     "confirmed": 3,
+     "confirmed": 4,
      "invalidated": 2,
-     "waiting": 4,
+     "waiting": 3,
      "expired": 0,
      "worked": 0,
      "failed": 1,
-     "open": 2,
+     "open": 3,
      "families": [
       {
        "ideas": 5,
        "listings": 7,
-       "confirmed": 2,
+       "confirmed": 3,
        "invalidated": 1,
-       "waiting": 2,
+       "waiting": 1,
        "expired": 0,
        "worked": 0,
        "failed": 0,
-       "open": 2,
+       "open": 3,
        "family": "Post-earnings drift"
       },
       {
@@ -957,8 +957,11 @@
       "confirmSide": "above",
       "invalidLevel": 620.8,
       "invalidSide": "below",
-      "days": 0,
-      "status": "waiting"
+      "days": 1,
+      "status": "waiting",
+      "lastDate": "2026-11-30",
+      "lastClose": 633.47,
+      "change": 0.72
      },
      {
       "symbol": "DLTR",
@@ -979,7 +982,7 @@
       "change": -0.82
      }
     ],
-    "graded": "2026-11-30T20:24:59.749246-05:00"
+    "graded": "2026-12-01T04:59:41.965231-05:00"
    }
   },
   {
@@ -1359,7 +1362,7 @@
       "change": -4.75
      }
     ],
-    "graded": "2026-11-30T20:25:00.441197-05:00"
+    "graded": "2026-12-01T04:59:41.865650-05:00"
    }
   },
   {
@@ -1757,7 +1760,7 @@
       "change": 5.9
      }
     ],
-    "graded": "2026-11-30T20:25:00.439789-05:00"
+    "graded": "2026-12-01T04:59:41.864321-05:00"
    }
   },
   {
@@ -2550,7 +2553,7 @@
       "change": -12.73
      }
     ],
-    "graded": "2026-11-30T20:25:00.438427-05:00"
+    "graded": "2026-12-01T04:59:41.791669-05:00"
    }
   },
   {
@@ -2958,14 +2961,24 @@
       "confirmSide": "above",
       "invalidLevel": 342.36,
       "invalidSide": "below",
-      "days": 6,
-      "status": "waiting",
-      "lastDate": "2026-11-27",
-      "lastClose": 366.76,
-      "change": 7.9
+      "days": 7,
+      "status": "confirmed",
+      "statusDate": "2026-11-30",
+      "statusClose": 403.96,
+      "after": {
+       "entry": 403.96,
+       "riskPct": 15.25,
+       "days": 0,
+       "outcome": "open",
+       "bestPct": 0.0,
+       "worstPct": 0.0
+      },
+      "lastDate": "2026-11-30",
+      "lastClose": 403.96,
+      "change": 18.84
      }
     ],
-    "graded": "2026-11-30T20:25:00.250099-05:00"
+    "graded": "2026-12-01T04:59:41.616132-05:00"
    }
   },
   {
@@ -7245,7 +7258,7 @@
       "change": 7.41
      }
     ],
-    "graded": "2026-11-30T20:25:00.188109-05:00"
+    "graded": "2026-12-01T04:59:41.542221-05:00"
    }
   },
   {
@@ -7614,25 +7627,25 @@
       "confirmSide": "above",
       "invalidLevel": null,
       "invalidSide": null,
-      "days": 17,
+      "days": 18,
       "status": "confirmed",
       "statusDate": "2026-11-11",
       "statusClose": 60.77,
       "after": {
        "entry": 60.77,
        "riskPct": null,
-       "days": 11,
+       "days": 12,
        "outcome": null,
        "bestPct": 0.0,
        "worstPct": -38.46,
-       "nowPct": -27.35
+       "nowPct": -21.08
       },
-      "lastDate": "2026-11-27",
-      "lastClose": 44.15,
-      "change": -17.85
+      "lastDate": "2026-11-30",
+      "lastClose": 47.96,
+      "change": -10.76
      }
     ],
-    "graded": "2026-11-30T20:25:00.185629-05:00"
+    "graded": "2026-12-01T04:59:41.473685-05:00"
    }
   },
   {
@@ -8018,7 +8031,7 @@
       "change": -8.37
      }
     ],
-    "graded": "2026-11-30T20:25:00.030961-05:00"
+    "graded": "2026-12-01T04:59:41.333554-05:00"
    }
   },
   {
