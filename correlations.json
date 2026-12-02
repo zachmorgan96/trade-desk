@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:03:28+00:00",
+ "updated": "2026-12-02T10:22:59+00:00",
  "source": "Yahoo Finance daily closes; correlations of daily changes on common U.S. trading days",
  "pairs": [
   {
@@ -630,14 +630,14 @@
    "yName": "Bitcoin",
    "xUnit": "%",
    "yUnit": "%",
-   "c20": -0.14,
-   "c60": 0.0,
-   "c250": 0.05,
+   "c20": -0.17,
+   "c60": -0.01,
+   "c250": 0.04,
    "bigThreshold": 1.48,
    "bigUp": {
     "days": 29,
-    "avg": 0.11,
-    "hitRate": 55
+    "avg": 0.05,
+    "hitRate": 52
    },
    "bigDown": {
     "days": 34,
@@ -669,7 +669,7 @@
     {
      "date": "2026-12-01",
      "x": 1.802,
-     "y": 1.517
+     "y": -0.182
     }
    ],
    "asOf": "2026-12-01"
