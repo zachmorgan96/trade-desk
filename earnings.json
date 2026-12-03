@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:53:58+00:00",
+ "updated": "2026-12-03T12:41:16+00:00",
  "source": "Nasdaq earnings calendar",
  "minMarketCap": 10000000000.0,
  "days": {
@@ -22,7 +22,7 @@
     "symbol": "MRVL",
     "name": "Marvell Technology, Inc.",
     "time": "time not supplied",
-    "marketCap": 134753223000.0,
+    "marketCap": 135171351000.0,
     "quarter": "Oct/2026",
     "epsForecast": 0.79,
     "estimates": 12,
@@ -46,7 +46,7 @@
     "symbol": "OKTA",
     "name": "Okta, Inc.",
     "time": "time not supplied",
-    "marketCap": 36062061000.0,
+    "marketCap": 36771836000.0,
     "quarter": "Oct/2026",
     "epsForecast": 0.43,
     "estimates": 10,
@@ -58,7 +58,7 @@
     "symbol": "NTAP",
     "name": "NetApp, Inc.",
     "time": "time not supplied",
-    "marketCap": 35304354000.0,
+    "marketCap": 32747204600.0,
     "quarter": "Oct/2026",
     "epsForecast": 2.14,
     "estimates": 8,
@@ -70,7 +70,7 @@
     "symbol": "CPRT",
     "name": "Copart, Inc.",
     "time": "time not supplied",
-    "marketCap": 28004407300.0,
+    "marketCap": 27476371500.0,
     "quarter": "Oct/2026",
     "epsForecast": 0.4,
     "estimates": 4,
@@ -79,22 +79,10 @@
     "surprise": -7.5
    },
    {
-    "symbol": "MDB",
-    "name": "MongoDB, Inc.",
-    "time": "time not supplied",
-    "marketCap": 27066931200.0,
-    "quarter": "Oct/2026",
-    "epsForecast": 0.08,
-    "estimates": 9,
-    "lastYearEps": null,
-    "eps": 0.51,
-    "surprise": 537.5
-   },
-   {
     "symbol": "TCOM",
     "name": "Trip.com Group Limited",
     "time": "time not supplied",
-    "marketCap": 26013122600.0,
+    "marketCap": 26202034200.0,
     "quarter": "Sep/2026",
     "epsForecast": 1.07,
     "estimates": 2,
@@ -103,10 +91,22 @@
     "surprise": 9.35
    },
    {
+    "symbol": "MDB",
+    "name": "MongoDB, Inc.",
+    "time": "time not supplied",
+    "marketCap": 21808265200.0,
+    "quarter": "Oct/2026",
+    "epsForecast": 0.08,
+    "estimates": 9,
+    "lastYearEps": null,
+    "eps": 0.51,
+    "surprise": 537.5
+   },
+   {
     "symbol": "CRDO",
     "name": "Credo Technology Group Holding Ltd",
     "time": "time not supplied",
-    "marketCap": 21994133500.0,
+    "marketCap": 21242325000.0,
     "quarter": "Oct/2026",
     "epsForecast": 1.03,
     "estimates": 6,
@@ -119,12 +119,14 @@
    {
     "symbol": "CRM",
     "name": "Salesforce, Inc.",
-    "time": "after close",
+    "time": "time not supplied",
     "marketCap": 160065274000.0,
     "quarter": "Oct/2026",
     "epsForecast": 2.41,
     "estimates": 13,
-    "lastYearEps": 2.66,
+    "lastYearEps": null,
+    "eps": 3.08,
+    "surprise": 27.8,
     "last": {
      "quarter": "Jul 2026",
      "date": "2026-08-26",
@@ -141,12 +143,14 @@
    {
     "symbol": "BMO",
     "name": "Bank Of Montreal",
-    "time": "before open",
+    "time": "time not supplied",
     "marketCap": 108524773000.0,
     "quarter": "Oct/2026",
     "epsForecast": 2.66,
     "estimates": 3,
-    "lastYearEps": 2.36,
+    "lastYearEps": null,
+    "eps": 2.67,
+    "surprise": 0.38,
     "last": {
      "quarter": "Jul 2026",
      "date": "2026-08-25",
@@ -163,12 +167,14 @@
    {
     "symbol": "SNOW",
     "name": "Snowflake Inc.",
-    "time": "after close",
+    "time": "time not supplied",
     "marketCap": 105741214000.0,
     "quarter": "Oct/2026",
     "epsForecast": -0.32,
     "estimates": 11,
-    "lastYearEps": -0.84,
+    "lastYearEps": null,
+    "eps": -0.7,
+    "surprise": -118.75,
     "last": {
      "quarter": "Jul 2026",
      "date": "2026-09-02",
@@ -185,12 +191,14 @@
    {
     "symbol": "BNS",
     "name": "Bank of Nova Scotia (The)",
-    "time": "before open",
+    "time": "time not supplied",
     "marketCap": 103306600000.0,
     "quarter": "Oct/2026",
     "epsForecast": 1.54,
     "estimates": 3,
-    "lastYearEps": 1.39,
+    "lastYearEps": null,
+    "eps": 1.54,
+    "surprise": null,
     "last": {
      "quarter": "Jul 2026",
      "date": "2026-08-25",
@@ -207,22 +215,26 @@
    {
     "symbol": "FIVE",
     "name": "Five Below, Inc.",
-    "time": "after close",
+    "time": "time not supplied",
     "marketCap": 11739722800.0,
     "quarter": "Oct/2026",
     "epsForecast": 1.18,
     "estimates": 8,
-    "lastYearEps": 0.68
+    "lastYearEps": null,
+    "eps": 1.55,
+    "surprise": 31.36
    },
    {
     "symbol": "NTSK",
     "name": "Netskope, Inc.",
-    "time": "after close",
+    "time": "time not supplied",
     "marketCap": 11313795100.0,
     "quarter": "Oct/2026",
     "epsForecast": -0.21,
     "estimates": 3,
-    "lastYearEps": -0.1
+    "lastYearEps": null,
+    "eps": -0.16,
+    "surprise": 23.81
    }
   ],
   "2026-12-03": [
@@ -308,7 +320,7 @@
     "time": "before open",
     "marketCap": 39161938000.0,
     "quarter": "Oct/2026",
-    "epsForecast": 1.17,
+    "epsForecast": 1.16,
     "estimates": 9,
     "lastYearEps": 1.05
    },
@@ -318,7 +330,7 @@
     "time": "before open",
     "marketCap": 29657516000.0,
     "quarter": "Oct/2026",
-    "epsForecast": 1.4,
+    "epsForecast": 1.41,
     "estimates": 13,
     "lastYearEps": 1.28
    },
@@ -455,7 +467,7 @@
     "time": "before open",
     "marketCap": 51839713000.0,
     "quarter": "Nov/2026",
-    "epsForecast": 36.04,
+    "epsForecast": 36.06,
     "estimates": 10,
     "lastYearEps": 31.04,
     "last": {
@@ -487,7 +499,7 @@
     "time": "after close",
     "marketCap": 25559803900.0,
     "quarter": "Oct/2026",
-    "epsForecast": 5.8,
+    "epsForecast": 5.78,
     "estimates": 8,
     "lastYearEps": 5.53
    },
