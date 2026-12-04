@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:02:45+00:00",
+ "updated": "2026-12-04T10:42:42+00:00",
  "source": "Nasdaq earnings calendar",
  "minMarketCap": 10000000000.0,
  "days": {
@@ -258,7 +258,9 @@
     "quarter": "Oct/2026",
     "epsForecast": 2.94,
     "estimates": 4,
-    "lastYearEps": 2.76,
+    "lastYearEps": null,
+    "eps": 2.76,
+    "surprise": null,
     "last": {
      "quarter": "Jul 2026",
      "date": "2026-08-27",
@@ -280,7 +282,9 @@
     "quarter": "Oct/2026",
     "epsForecast": 1.76,
     "estimates": 3,
-    "lastYearEps": 1.57,
+    "lastYearEps": null,
+    "eps": 1.57,
+    "surprise": null,
     "last": {
      "quarter": "Jul 2026",
      "date": "2026-08-27",
@@ -302,7 +306,9 @@
     "quarter": "Oct/2026",
     "epsForecast": 1.73,
     "estimates": 3,
-    "lastYearEps": 1.57,
+    "lastYearEps": null,
+    "eps": 1.57,
+    "surprise": null,
     "last": {
      "quarter": "Jul 2026",
      "date": "2026-08-27",
@@ -324,7 +330,9 @@
     "quarter": "Oct/2026",
     "epsForecast": 1.68,
     "estimates": 7,
-    "lastYearEps": 1.42
+    "lastYearEps": null,
+    "eps": 1.42,
+    "surprise": null
    },
    {
     "symbol": "KR",
@@ -334,7 +342,9 @@
     "quarter": "Oct/2026",
     "epsForecast": 1.16,
     "estimates": 9,
-    "lastYearEps": 1.05
+    "lastYearEps": null,
+    "eps": 1.05,
+    "surprise": null
    },
    {
     "symbol": "DG",
@@ -344,7 +354,9 @@
     "quarter": "Oct/2026",
     "epsForecast": 1.41,
     "estimates": 13,
-    "lastYearEps": 1.28
+    "lastYearEps": null,
+    "eps": 1.28,
+    "surprise": null
    },
    {
     "symbol": "ULTA",
@@ -354,7 +366,9 @@
     "quarter": "Oct/2026",
     "epsForecast": 5.71,
     "estimates": 12,
-    "lastYearEps": 5.14
+    "lastYearEps": null,
+    "eps": 5.14,
+    "surprise": null
    },
    {
     "symbol": "IOT",
@@ -364,7 +378,9 @@
     "quarter": "Oct/2026",
     "epsForecast": 0.03,
     "estimates": 5,
-    "lastYearEps": 0.01
+    "lastYearEps": null,
+    "eps": 0.01,
+    "surprise": null
    },
    {
     "symbol": "DOCU",
@@ -374,7 +390,9 @@
     "quarter": "Oct/2026",
     "epsForecast": 0.53,
     "estimates": 7,
-    "lastYearEps": 0.42
+    "lastYearEps": null,
+    "eps": 0.42,
+    "surprise": null
    },
    {
     "symbol": "BF.B",
@@ -384,7 +402,9 @@
     "quarter": "Oct/2026",
     "epsForecast": 0.46,
     "estimates": 4,
-    "lastYearEps": 0.47
+    "lastYearEps": null,
+    "eps": 0.47,
+    "surprise": null
    },
    {
     "symbol": "GWRE",
@@ -394,7 +414,9 @@
     "quarter": "Oct/2026",
     "epsForecast": 0.36,
     "estimates": 7,
-    "lastYearEps": 0.38
+    "lastYearEps": null,
+    "eps": 0.38,
+    "surprise": null
    },
    {
     "symbol": "HRL",
@@ -404,7 +426,9 @@
     "quarter": "Oct/2026",
     "epsForecast": 0.38,
     "estimates": 5,
-    "lastYearEps": 0.32
+    "lastYearEps": null,
+    "eps": 0.32,
+    "surprise": null
    },
    {
     "symbol": "COO",
@@ -414,7 +438,9 @@
     "quarter": "Oct/2026",
     "epsForecast": 1.07,
     "estimates": 7,
-    "lastYearEps": 1.15
+    "lastYearEps": null,
+    "eps": 1.15,
+    "surprise": null
    }
   ],
   "2026-12-04": [],
