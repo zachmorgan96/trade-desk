@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T16:40:28.637873-05:00",
+ "updated": "2026-12-04T21:57:14.163559-05:00",
  "source": "Yahoo Finance 5-minute and daily bars; lessons by the close review",
  "types": {
   "trend-up": "Rally all day",
@@ -660,8 +660,8 @@
      "closeLocation": 0.24,
      "highAt": "09:30",
      "lowAt": "15:25",
-     "vwapCrosses": 13,
-     "pctAboveVwapAfter10": 19
+     "vwapCrosses": 3,
+     "pctAboveVwapAfter10": 3
     },
     "expectedMovePct": 1.163,
     "actualMoveVsExpected": 1.28,
@@ -752,7 +752,7 @@
        "last": 730.07,
        "vsOpen": -0.55,
        "vsPrevClose": -1.232,
-       "vwap": 731.23,
+       "vwap": 732.65,
        "aboveVwap": false,
        "vwapCrosses": 1
       },
@@ -793,7 +793,7 @@
       "gapFilled": false
      }
     },
-    "summary": "Sell-off all day. SPY closed -1.49% on the day (-0.81% from the open). High-to-low it moved 1.43%, a smaller range than usual (0.8x the last 20 days). It broke the first 30 minutes' range down at 10:10 and that break held into the close. It crossed VWAP 13 times (lots of crossing is a chop sign).",
+    "summary": "Sell-off all day. SPY closed -1.49% on the day (-0.81% from the open). High-to-low it moved 1.43%, a smaller range than usual (0.8x the last 20 days). It broke the first 30 minutes' range down at 10:10 and that break held into the close. It crossed VWAP 3 times.",
     "usEvents": [
      {
       "time": "8:30 AM",
@@ -1014,7 +1014,7 @@
      }
     ],
     "swing": [],
-    "graded": "2026-12-04T16:37:02.695804-05:00"
+    "graded": "2026-12-04T21:57:12.801349-05:00"
    }
   },
   {
@@ -1763,7 +1763,7 @@
       "change": -1.91
      }
     ],
-    "graded": "2026-12-04T16:37:05.135797-05:00"
+    "graded": "2026-12-04T21:57:14.159005-05:00"
    }
   },
   {
@@ -2112,7 +2112,7 @@
       "change": -1.23
      }
     ],
-    "graded": "2026-12-04T16:37:04.889130-05:00"
+    "graded": "2026-12-04T21:57:14.027328-05:00"
    }
   },
   {
@@ -2490,7 +2490,7 @@
       "change": 2.89
      }
     ],
-    "graded": "2026-12-04T16:37:04.887817-05:00"
+    "graded": "2026-12-04T21:57:14.026236-05:00"
    }
   },
   {
@@ -2870,7 +2870,7 @@
       "change": -1.18
      }
     ],
-    "graded": "2026-12-04T16:37:04.677849-05:00"
+    "graded": "2026-12-04T21:57:13.934851-05:00"
    }
   },
   {
@@ -3268,7 +3268,7 @@
       "change": 9.86
      }
     ],
-    "graded": "2026-12-04T16:37:04.676436-05:00"
+    "graded": "2026-12-04T21:57:13.933889-05:00"
    }
   },
   {
@@ -4061,7 +4061,7 @@
       "change": -10.76
      }
     ],
-    "graded": "2026-12-04T16:37:04.445660-05:00"
+    "graded": "2026-12-04T21:57:13.806760-05:00"
    }
   },
   {
@@ -8768,7 +8768,7 @@
       "change": 10.27
      }
     ],
-    "graded": "2026-12-04T16:37:03.953354-05:00"
+    "graded": "2026-12-04T21:57:13.469875-05:00"
    }
   },
   {
@@ -9155,7 +9155,7 @@
       "change": -3.03
      }
     ],
-    "graded": "2026-12-04T16:37:03.463886-05:00"
+    "graded": "2026-12-04T21:57:13.178546-05:00"
    }
   },
   {
