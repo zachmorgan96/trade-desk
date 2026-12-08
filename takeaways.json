@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T18:52:45.033151-05:00",
+ "updated": "2026-12-07T20:32:13.433464-05:00",
  "source": "Yahoo Finance 5-minute and daily bars; lessons by the close review",
  "types": {
   "trend-up": "Rally all day",
@@ -937,7 +937,7 @@
      }
     ],
     "swing": [],
-    "graded": "2026-12-07T18:52:44.255006-05:00"
+    "graded": "2026-12-07T20:32:11.788442-05:00"
    }
   },
   {
@@ -2035,11 +2035,11 @@
       "confirmSide": "above",
       "invalidLevel": 251.11,
       "invalidSide": "below",
-      "days": 4,
+      "days": 3,
       "status": "waiting",
-      "lastDate": "2026-12-07",
-      "lastClose": 255.26,
-      "change": -2.75
+      "lastDate": "2026-12-04",
+      "lastClose": 254.52,
+      "change": -3.03
      },
      {
       "symbol": "COP",
@@ -2053,16 +2053,16 @@
       "confirmSide": "above",
       "invalidLevel": 138.8,
       "invalidSide": "below",
-      "days": 4,
+      "days": 3,
       "status": "invalidated",
       "statusDate": "2026-12-03",
       "statusClose": 137.51,
-      "lastDate": "2026-12-07",
-      "lastClose": 136.01,
-      "change": -2.85
+      "lastDate": "2026-12-04",
+      "lastClose": 137.33,
+      "change": -1.91
      }
     ],
-    "graded": "2026-12-07T18:52:45.025116-05:00"
+    "graded": "2026-12-07T20:32:13.423975-05:00"
    }
   },
   {
@@ -2393,25 +2393,25 @@
       "confirmSide": "above",
       "invalidLevel": 620.8,
       "invalidSide": "below",
-      "days": 5,
+      "days": 4,
       "status": "confirmed",
       "statusDate": "2026-12-01",
       "statusClose": 647.97,
       "after": {
        "entry": 647.97,
        "riskPct": 4.19,
-       "days": 4,
+       "days": 3,
        "outcome": "open",
-       "bestPct": 1.72,
+       "bestPct": 1.2,
        "worstPct": -3.94,
-       "nowPct": 0.41
+       "nowPct": -3.44
       },
-      "lastDate": "2026-12-07",
-      "lastClose": 650.6,
-      "change": 2.7
+      "lastDate": "2026-12-04",
+      "lastClose": 625.7,
+      "change": -1.23
      }
     ],
-    "graded": "2026-12-07T18:52:44.929088-05:00"
+    "graded": "2026-12-07T20:32:13.268155-05:00"
    }
   },
   {
@@ -2724,22 +2724,22 @@
       "confirmSide": "above",
       "invalidLevel": 248.45,
       "invalidSide": "below",
-      "days": 6,
+      "days": 5,
       "status": "confirmed",
       "statusDate": "2026-12-01",
       "statusClose": 262.48,
       "after": {
        "entry": 262.48,
        "riskPct": 5.35,
-       "days": 4,
+       "days": 3,
        "outcome": "open",
        "bestPct": 1.72,
        "worstPct": -3.87,
-       "nowPct": -2.75
+       "nowPct": -3.03
       },
-      "lastDate": "2026-12-07",
-      "lastClose": 255.26,
-      "change": 0.45
+      "lastDate": "2026-12-04",
+      "lastClose": 254.52,
+      "change": 0.16
      },
      {
       "symbol": "META",
@@ -2753,22 +2753,22 @@
       "confirmSide": "above",
       "invalidLevel": 620.8,
       "invalidSide": "below",
-      "days": 6,
+      "days": 5,
       "status": "confirmed",
       "statusDate": "2026-12-01",
       "statusClose": 647.97,
       "after": {
        "entry": 647.97,
        "riskPct": 4.19,
-       "days": 4,
+       "days": 3,
        "outcome": "open",
-       "bestPct": 1.72,
+       "bestPct": 1.2,
        "worstPct": -3.94,
-       "nowPct": 0.41
+       "nowPct": -3.44
       },
-      "lastDate": "2026-12-07",
-      "lastClose": 650.6,
-      "change": 3.44
+      "lastDate": "2026-12-04",
+      "lastClose": 625.7,
+      "change": -0.52
      },
      {
       "symbol": "DLTR",
@@ -2782,14 +2782,14 @@
       "confirmSide": "above",
       "invalidLevel": 139.77,
       "invalidSide": "below",
-      "days": 6,
+      "days": 5,
       "status": "waiting",
-      "lastDate": "2026-12-07",
-      "lastClose": 150.17,
-      "change": 1.1
+      "lastDate": "2026-12-04",
+      "lastClose": 152.82,
+      "change": 2.89
      }
     ],
-    "graded": "2026-12-07T18:52:44.927935-05:00"
+    "graded": "2026-12-07T20:32:13.266771-05:00"
    }
   },
   {
@@ -3162,14 +3162,14 @@
       "confirmSide": "above",
       "invalidLevel": 139.77,
       "invalidSide": "below",
-      "days": 8,
+      "days": 7,
       "status": "waiting",
-      "lastDate": "2026-12-07",
-      "lastClose": 150.17,
-      "change": -2.9
+      "lastDate": "2026-12-04",
+      "lastClose": 152.82,
+      "change": -1.18
      }
     ],
-    "graded": "2026-12-07T18:52:44.873252-05:00"
+    "graded": "2026-12-07T20:32:13.113556-05:00"
    }
   },
   {
@@ -3560,14 +3560,14 @@
       "confirmSide": "above",
       "invalidLevel": 139.77,
       "invalidSide": "below",
-      "days": 9,
+      "days": 8,
       "status": "waiting",
-      "lastDate": "2026-12-07",
-      "lastClose": 150.17,
-      "change": 7.96
+      "lastDate": "2026-12-04",
+      "lastClose": 152.82,
+      "change": 9.86
      }
     ],
-    "graded": "2026-12-07T18:52:44.872164-05:00"
+    "graded": "2026-12-07T20:32:13.112018-05:00"
    }
   },
   {
@@ -4313,22 +4313,22 @@
       "confirmSide": "above",
       "invalidLevel": 123.27,
       "invalidSide": "below",
-      "days": 11,
+      "days": 10,
       "status": "confirmed",
       "statusDate": "2026-11-23",
       "statusClose": 129.58,
       "after": {
        "entry": 129.58,
        "riskPct": 4.87,
-       "days": 9,
+       "days": 8,
        "outcome": "open",
        "bestPct": 2.79,
        "worstPct": -3.5,
-       "nowPct": -2.98
+       "nowPct": -2.18
       },
-      "lastDate": "2026-12-07",
-      "lastClose": 125.72,
-      "change": -0.25
+      "lastDate": "2026-12-04",
+      "lastClose": 126.76,
+      "change": 0.57
      },
      {
       "symbol": "INTU",
@@ -4342,25 +4342,25 @@
       "confirmSide": "below",
       "invalidLevel": 302.59,
       "invalidSide": "above",
-      "days": 11,
+      "days": 10,
       "status": "confirmed",
       "statusDate": "2026-11-20",
       "statusClose": 270.44,
       "after": {
        "entry": 270.44,
        "riskPct": 11.89,
-       "days": 10,
+       "days": 9,
        "outcome": "open",
        "bestPct": 2.7,
        "worstPct": -7.5,
-       "nowPct": -1.23
+       "nowPct": -2.3
       },
-      "lastDate": "2026-12-07",
-      "lastClose": 273.77,
-      "change": -11.69
+      "lastDate": "2026-12-04",
+      "lastClose": 276.65,
+      "change": -10.76
      }
     ],
-    "graded": "2026-12-07T18:52:44.779623-05:00"
+    "graded": "2026-12-07T20:32:12.967599-05:00"
    }
   },
   {
@@ -9016,11 +9016,11 @@
       "after": {
        "entry": 355.63,
        "riskPct": 4.12,
-       "days": 17,
+       "days": 16,
        "outcome": "open",
        "bestPct": 1.46,
        "worstPct": -4.24,
-       "nowPct": -1.73
+       "nowPct": -2.74
       },
       "lastDate": "2026-12-03",
       "lastClose": 346.85,
@@ -9067,7 +9067,7 @@
       "change": 10.27
      }
     ],
-    "graded": "2026-12-07T18:52:44.623677-05:00"
+    "graded": "2026-12-07T20:32:12.598940-05:00"
    }
   },
   {
@@ -9443,18 +9443,18 @@
       "after": {
        "entry": 60.77,
        "riskPct": null,
-       "days": 17,
+       "days": 16,
        "outcome": null,
        "bestPct": 0.0,
        "worstPct": -38.46,
-       "nowPct": -25.57
+       "nowPct": -21.11
       },
       "lastDate": "2026-12-02",
       "lastClose": 52.11,
       "change": -3.03
      }
     ],
-    "graded": "2026-12-07T18:52:44.468129-05:00"
+    "graded": "2026-12-07T20:32:12.283963-05:00"
    }
   },
   {
