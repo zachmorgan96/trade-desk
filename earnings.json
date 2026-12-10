@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:36:40+00:00",
+ "updated": "2026-12-10T09:48:18+00:00",
  "source": "Nasdaq earnings calendar",
  "minMarketCap": 10000000000.0,
  "days": {
@@ -124,7 +124,9 @@
     "quarter": "Oct/2026",
     "epsForecast": 3.45,
     "estimates": 11,
-    "lastYearEps": 1.61,
+    "lastYearEps": null,
+    "eps": 1.61,
+    "surprise": null,
     "last": {
      "quarter": "Jul 2026",
      "date": "2026-09-02",
@@ -146,7 +148,9 @@
     "quarter": "Nov/2026",
     "epsForecast": 5.11,
     "estimates": 12,
-    "lastYearEps": 4.55,
+    "lastYearEps": null,
+    "eps": 4.55,
+    "surprise": null,
     "last": {
      "quarter": "Aug 2026",
      "date": "2026-09-10",
@@ -290,7 +294,7 @@
     "marketCap": 18156546000.0,
     "quarter": "Nov/2026",
     "epsForecast": null,
-    "estimates": 1,
+    "estimates": 3,
     "lastYearEps": 2.03
    },
    {
