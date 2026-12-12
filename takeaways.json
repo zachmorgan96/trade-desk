@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11T16:38:48.521568-05:00",
+ "updated": "2026-12-11T22:29:13.225281-05:00",
  "source": "Yahoo Finance 5-minute and daily bars; lessons by the close review",
  "types": {
   "trend-up": "Rally all day",
@@ -49,17 +49,17 @@
    },
    {
     "clue": "SPY crossed VWAP 3+ times by 10:30",
-    "days": 29,
+    "days": 28,
     "counts": {
      "trend-up": 3,
      "trend-down": 11,
      "reversal-up": 2,
      "reversal-down": 3,
-     "chop": 10
+     "chop": 9
     },
-    "trendRate": 48,
-    "chopRate": 34,
-    "followedLeanRate": 34
+    "trendRate": 50,
+    "chopRate": 32,
+    "followedLeanRate": 36
    },
    {
     "clue": "SPY on one side of VWAP all morning (0-1 crosses by 10:30)",
@@ -660,8 +660,8 @@
      "closeLocation": 0.37,
      "highAt": "11:30",
      "lowAt": "10:00",
-     "vwapCrosses": 5,
-     "pctAboveVwapAfter10": 65
+     "vwapCrosses": 3,
+     "pctAboveVwapAfter10": 78
     },
     "expectedMovePct": 1.652,
     "actualMoveVsExpected": 0.16,
@@ -752,15 +752,15 @@
        "last": 705.33,
        "vsOpen": 0.354,
        "vsPrevClose": 0.26,
-       "vwap": 703.79,
+       "vwap": 704.0,
        "aboveVwap": true,
-       "vwapCrosses": 4
+       "vwapCrosses": 2
       },
       "qqq": {
        "last": 637.05,
        "vsOpen": 0.536,
        "vsPrevClose": 0.703,
-       "vwap": 635.24,
+       "vwap": 634.52,
        "aboveVwap": true,
        "vwapCrosses": 5
       },
@@ -792,7 +792,7 @@
       "orBreak": null
      }
     },
-    "summary": "Chop. SPY closed +0.27% on the day (+0.36% from the open). High-to-low it moved 1.37%, a smaller range than usual (0.8x the last 20 days). It broke the first 30 minutes' range up at 10:35 and that break did not hold. It crossed VWAP 5 times.",
+    "summary": "Chop. SPY closed +0.27% on the day (+0.36% from the open). High-to-low it moved 1.37%, a smaller range than usual (0.8x the last 20 days). It broke the first 30 minutes' range up at 10:35 and that break did not hold. It crossed VWAP 3 times.",
     "usEvents": []
    },
    "written": {
@@ -903,7 +903,7 @@
      }
     ],
     "swing": [],
-    "graded": "2026-12-11T16:36:41.779339-05:00"
+    "graded": "2026-12-11T22:29:12.603446-05:00"
    }
   },
   {
@@ -4006,7 +4006,7 @@
        "days": 8,
        "outcome": "worked",
        "outcomeDate": "2026-12-11",
-       "bestPct": 6.17,
+       "bestPct": 6.18,
        "worstPct": -3.94,
        "nowPct": 6.08
       },
@@ -4033,7 +4033,7 @@
       "change": -0.44
      }
     ],
-    "graded": "2026-12-11T16:36:42.686797-05:00"
+    "graded": "2026-12-11T22:29:13.220437-05:00"
    }
   },
   {
@@ -4413,7 +4413,7 @@
       "change": -4.38
      }
     ],
-    "graded": "2026-12-11T16:36:42.351475-05:00"
+    "graded": "2026-12-11T22:29:12.924666-05:00"
    }
   },
   {
@@ -4811,7 +4811,7 @@
       "change": 6.31
      }
     ],
-    "graded": "2026-12-11T16:36:42.349517-05:00"
+    "graded": "2026-12-11T22:29:12.923606-05:00"
    }
   },
   {
@@ -5604,7 +5604,7 @@
       "change": -10.49
      }
     ],
-    "graded": "2026-12-11T16:36:42.182565-05:00"
+    "graded": "2026-12-11T22:29:12.820845-05:00"
    }
   },
   {
