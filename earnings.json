@@ -1,222 +1,8 @@
 {
- "updated": "2026-12-13T23:54:30+00:00",
+ "updated": "2026-12-14T10:01:24+00:00",
  "source": "Nasdaq earnings calendar",
  "minMarketCap": 10000000000.0,
  "days": {
-  "2026-12-07": [
-   {
-    "symbol": "TOL",
-    "name": "Toll Brothers, Inc.",
-    "time": "time not supplied",
-    "marketCap": 12763281400.0,
-    "quarter": "Oct/2026",
-    "epsForecast": 4.88,
-    "estimates": 7,
-    "lastYearEps": null,
-    "eps": 4.11,
-    "surprise": -15.78
-   }
-  ],
-  "2026-12-08": [
-   {
-    "symbol": "SNPS",
-    "name": "Synopsys, Inc.",
-    "time": "time not supplied",
-    "marketCap": 84774306000.0,
-    "quarter": "Oct/2026",
-    "epsForecast": 3.09,
-    "estimates": 6,
-    "lastYearEps": null,
-    "eps": 3.38,
-    "surprise": 9.39,
-    "last": {
-     "quarter": "Jul 2026",
-     "date": "2026-08-26",
-     "eps": 2.85,
-     "forecast": 2.66,
-     "surprise": 7.14
-    },
-    "reaction": {
-     "date": "2026-08-27",
-     "gap": 2.36,
-     "close": 13.39
-    }
-   },
-   {
-    "symbol": "AZO",
-    "name": "AutoZone, Inc.",
-    "time": "time not supplied",
-    "marketCap": 50891112000.0,
-    "quarter": "Nov/2026",
-    "epsForecast": 36.06,
-    "estimates": 10,
-    "lastYearEps": null,
-    "eps": 37.51,
-    "surprise": 4.02,
-    "last": {
-     "quarter": "Aug 2026",
-     "date": "2026-09-22",
-     "eps": 56.05,
-     "forecast": 54.54,
-     "surprise": 2.77
-    },
-    "reaction": {
-     "date": "2026-09-22",
-     "gap": 3.25,
-     "close": 3.26,
-     "guessed": true
-    }
-   },
-   {
-    "symbol": "SUNB",
-    "name": "Sunbelt Rentals Holdings, Inc.",
-    "time": "time not supplied",
-    "marketCap": 32068919300.0,
-    "quarter": "Oct/2026",
-    "epsForecast": 1.16,
-    "estimates": 1,
-    "lastYearEps": null,
-    "eps": 1.37,
-    "surprise": 18.1
-   },
-   {
-    "symbol": "CASY",
-    "name": "Caseys General Stores, Inc.",
-    "time": "time not supplied",
-    "marketCap": 27346589700.0,
-    "quarter": "Oct/2026",
-    "epsForecast": 5.78,
-    "estimates": 8,
-    "lastYearEps": null,
-    "eps": 5.95,
-    "surprise": 2.94
-   },
-   {
-    "symbol": "SAIL",
-    "name": "SailPoint, Inc.",
-    "time": "time not supplied",
-    "marketCap": 13451020300.0,
-    "quarter": "Oct/2026",
-    "epsForecast": 0.08,
-    "estimates": 7,
-    "lastYearEps": null,
-    "eps": 0.08,
-    "surprise": null
-   },
-   {
-    "symbol": "GME",
-    "name": "GameStop Corporation",
-    "time": "time not supplied",
-    "marketCap": 12738251800.0,
-    "quarter": "Oct/2026",
-    "epsForecast": 0.2,
-    "estimates": 1,
-    "lastYearEps": null,
-    "eps": 0.3,
-    "surprise": 50.0
-   }
-  ],
-  "2026-12-09": [
-   {
-    "symbol": "AVGO",
-    "name": "Broadcom Inc.",
-    "time": "time not supplied",
-    "marketCap": 1540259450000.0,
-    "quarter": "Oct/2026",
-    "epsForecast": 3.45,
-    "estimates": 11,
-    "lastYearEps": null,
-    "eps": 3.6,
-    "surprise": 4.35,
-    "last": {
-     "quarter": "Jul 2026",
-     "date": "2026-09-02",
-     "eps": 3.03,
-     "forecast": 2.83,
-     "surprise": 7.07
-    },
-    "reaction": {
-     "date": "2026-09-03",
-     "gap": -4.22,
-     "close": -2.74
-    }
-   },
-   {
-    "symbol": "ADBE",
-    "name": "Adobe Inc.",
-    "time": "time not supplied",
-    "marketCap": 79402639000.0,
-    "quarter": "Nov/2026",
-    "epsForecast": 5.11,
-    "estimates": 12,
-    "lastYearEps": null,
-    "eps": 5.14,
-    "surprise": 0.59,
-    "last": {
-     "quarter": "Aug 2026",
-     "date": "2026-09-10",
-     "eps": 4.75,
-     "forecast": 4.86,
-     "surprise": -2.26
-    },
-    "reaction": {
-     "date": "2026-09-11",
-     "gap": -2.68,
-     "close": 1.37
-    }
-   },
-   {
-    "symbol": "CHWY",
-    "name": "Chewy, Inc.",
-    "time": "time not supplied",
-    "marketCap": 10127128600.0,
-    "quarter": "Oct/2026",
-    "epsForecast": 0.19,
-    "estimates": 9,
-    "lastYearEps": null,
-    "eps": 0.19,
-    "surprise": null
-   }
-  ],
-  "2026-12-10": [
-   {
-    "symbol": "COST",
-    "name": "Costco Wholesale Corporation",
-    "time": "time not supplied",
-    "marketCap": 473245614000.0,
-    "quarter": "Nov/2026",
-    "epsForecast": 4.92,
-    "estimates": 11,
-    "lastYearEps": null,
-    "eps": 4.93,
-    "surprise": 0.2,
-    "last": {
-     "quarter": "Aug 2026",
-     "date": "2026-09-24",
-     "eps": 6.6,
-     "forecast": 6.48,
-     "surprise": 1.85
-    },
-    "reaction": {
-     "date": "2026-09-25",
-     "gap": -1.06,
-     "close": 2.93
-    }
-   },
-   {
-    "symbol": "CIEN",
-    "name": "Ciena Corporation",
-    "time": "time not supplied",
-    "marketCap": 33122218000.0,
-    "quarter": "Oct/2026",
-    "epsForecast": 1.77,
-    "estimates": 8,
-    "lastYearEps": null,
-    "eps": 1.6,
-    "surprise": -9.6
-   }
-  ],
-  "2026-12-11": [],
   "2026-12-14": [
    {
     "symbol": "ORCL",
@@ -311,7 +97,7 @@
     "marketCap": 18042353700.0,
     "quarter": "Nov/2026",
     "epsForecast": null,
-    "estimates": 1,
+    "estimates": 3,
     "lastYearEps": 2.03
    }
   ],
@@ -456,7 +242,23 @@
     "estimates": 10,
     "lastYearEps": 2.08
    }
-  ]
+  ],
+  "2026-12-21": [],
+  "2026-12-22": [
+   {
+    "symbol": "PAYX",
+    "name": "Paychex, Inc.",
+    "time": "before open",
+    "marketCap": 40111878000.0,
+    "quarter": "Nov/2026",
+    "epsForecast": 1.29,
+    "estimates": 7,
+    "lastYearEps": 1.26
+   }
+  ],
+  "2026-12-23": [],
+  "2026-12-24": [],
+  "2026-12-25": []
  },
  "errors": []
 }
