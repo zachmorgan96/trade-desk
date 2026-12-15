@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:43:03+00:00",
+ "updated": "2026-12-15T15:29:58+00:00",
  "source": "Nasdaq earnings calendar",
  "minMarketCap": 10000000000.0,
  "days": {
@@ -7,14 +7,14 @@
    {
     "symbol": "ORCL",
     "name": "Oracle Corporation",
-    "time": "after close",
+    "time": "time not supplied",
     "marketCap": 293846680000.0,
     "quarter": "Nov/2026",
     "epsForecast": 1.56,
     "estimates": 10,
     "lastYearEps": null,
-    "eps": 1.95,
-    "surprise": null,
+    "eps": 1.68,
+    "surprise": 7.69,
     "last": {
      "quarter": "Aug 2026",
      "date": "2026-09-10",
@@ -37,7 +37,7 @@
     "marketCap": 188662039000.0,
     "quarter": "Sep/2026",
     "epsForecast": null,
-    "estimates": 3,
+    "estimates": 1,
     "lastYearEps": null
    },
    {
@@ -69,7 +69,7 @@
     "marketCap": 50863309000.0,
     "quarter": "Oct/2026",
     "epsForecast": null,
-    "estimates": 3,
+    "estimates": 1,
     "lastYearEps": 1.33
    },
    {
@@ -122,7 +122,7 @@
     "time": "after close",
     "marketCap": 857207800000.0,
     "quarter": "Nov/2026",
-    "epsForecast": 38.01,
+    "epsForecast": 38.22,
     "estimates": 8,
     "lastYearEps": 4.61,
     "last": {
