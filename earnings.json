@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:44:32+00:00",
+ "updated": "2026-12-15T09:43:03+00:00",
  "source": "Nasdaq earnings calendar",
  "minMarketCap": 10000000000.0,
  "days": {
@@ -37,7 +37,7 @@
     "marketCap": 188662039000.0,
     "quarter": "Sep/2026",
     "epsForecast": null,
-    "estimates": 0,
+    "estimates": 3,
     "lastYearEps": null
    },
    {

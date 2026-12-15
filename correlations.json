@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:44:36+00:00",
+ "updated": "2026-12-15T09:43:08+00:00",
  "source": "Yahoo Finance daily closes; correlations of daily changes on common U.S. trading days",
  "pairs": [
   {
@@ -669,7 +669,7 @@
     {
      "date": "2026-12-14",
      "x": -1.369,
-     "y": -6.906
+     "y": -6.155
     }
    ],
    "asOf": "2026-12-14"
