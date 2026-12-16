@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16T04:32:36.416267-05:00",
+ "updated": "2026-12-16T14:57:15.108617-05:00",
  "source": "Yahoo Finance 5-minute and daily bars; lessons by the close review",
  "types": {
   "trend-up": "Rally all day",
@@ -4727,22 +4727,22 @@
       "confirmSide": "above",
       "invalidLevel": 248.45,
       "invalidSide": "below",
-      "days": 11,
+      "days": 12,
       "status": "confirmed",
       "statusDate": "2026-12-01",
       "statusClose": 262.48,
       "after": {
        "entry": 262.48,
        "riskPct": 5.35,
-       "days": 9,
+       "days": 10,
        "outcome": "open",
        "bestPct": 1.72,
        "worstPct": -5.06,
-       "nowPct": -3.51
+       "nowPct": -4.42
       },
-      "lastDate": "2026-12-14",
-      "lastClose": 253.28,
-      "change": -0.33
+      "lastDate": "2026-12-15",
+      "lastClose": 250.87,
+      "change": -1.28
      },
      {
       "symbol": "META",
@@ -4756,23 +4756,23 @@
       "confirmSide": "above",
       "invalidLevel": 620.8,
       "invalidSide": "below",
-      "days": 11,
+      "days": 12,
       "status": "confirmed",
       "statusDate": "2026-12-01",
       "statusClose": 647.97,
       "after": {
        "entry": 647.97,
        "riskPct": 4.19,
-       "days": 9,
+       "days": 10,
        "outcome": "worked",
        "outcomeDate": "2026-12-11",
        "bestPct": 6.18,
        "worstPct": -3.94,
-       "nowPct": 1.72
+       "nowPct": 1.5
       },
-      "lastDate": "2026-12-14",
-      "lastClose": 659.14,
-      "change": 4.8
+      "lastDate": "2026-12-15",
+      "lastClose": 657.72,
+      "change": 4.57
      },
      {
       "symbol": "DLTR",
@@ -4786,14 +4786,14 @@
       "confirmSide": "above",
       "invalidLevel": 139.77,
       "invalidSide": "below",
-      "days": 11,
+      "days": 12,
       "status": "waiting",
-      "lastDate": "2026-12-14",
-      "lastClose": 145.93,
-      "change": -1.75
+      "lastDate": "2026-12-15",
+      "lastClose": 142.38,
+      "change": -4.14
      }
     ],
-    "graded": "2026-12-16T04:32:36.409374-05:00"
+    "graded": "2026-12-16T14:57:15.101969-05:00"
    }
   },
   {
@@ -5166,14 +5166,14 @@
       "confirmSide": "above",
       "invalidLevel": 139.77,
       "invalidSide": "below",
-      "days": 13,
+      "days": 14,
       "status": "waiting",
-      "lastDate": "2026-12-14",
-      "lastClose": 145.93,
-      "change": -5.64
+      "lastDate": "2026-12-15",
+      "lastClose": 142.38,
+      "change": -7.93
      }
     ],
-    "graded": "2026-12-16T04:32:36.248798-05:00"
+    "graded": "2026-12-16T14:57:14.914164-05:00"
    }
   },
   {
@@ -5564,14 +5564,14 @@
       "confirmSide": "above",
       "invalidLevel": 139.77,
       "invalidSide": "below",
-      "days": 14,
+      "days": 15,
       "status": "waiting",
-      "lastDate": "2026-12-14",
-      "lastClose": 145.93,
-      "change": 4.91
+      "lastDate": "2026-12-15",
+      "lastClose": 142.38,
+      "change": 2.36
      }
     ],
-    "graded": "2026-12-16T04:32:36.247691-05:00"
+    "graded": "2026-12-16T14:57:14.913053-05:00"
    }
   },
   {
@@ -6317,23 +6317,23 @@
       "confirmSide": "above",
       "invalidLevel": 123.27,
       "invalidSide": "below",
-      "days": 16,
+      "days": 17,
       "status": "confirmed",
       "statusDate": "2026-11-23",
       "statusClose": 129.58,
       "after": {
        "entry": 129.58,
        "riskPct": 4.87,
-       "days": 14,
+       "days": 15,
        "outcome": "failed",
        "outcomeDate": "2026-12-14",
        "bestPct": 2.79,
        "worstPct": -5.84,
-       "nowPct": -5.39
+       "nowPct": -7.12
       },
-      "lastDate": "2026-12-14",
-      "lastClose": 122.6,
-      "change": -2.73
+      "lastDate": "2026-12-15",
+      "lastClose": 120.36,
+      "change": -4.51
      },
      {
       "symbol": "INTU",
@@ -6347,25 +6347,25 @@
       "confirmSide": "below",
       "invalidLevel": 302.59,
       "invalidSide": "above",
-      "days": 16,
+      "days": 17,
       "status": "confirmed",
       "statusDate": "2026-11-20",
       "statusClose": 270.44,
       "after": {
        "entry": 270.44,
        "riskPct": 11.89,
-       "days": 15,
+       "days": 16,
        "outcome": "open",
        "bestPct": 2.7,
        "worstPct": -7.5,
-       "nowPct": -2.08
+       "nowPct": -0.95
       },
-      "lastDate": "2026-12-14",
-      "lastClose": 276.06,
-      "change": -10.95
+      "lastDate": "2026-12-15",
+      "lastClose": 273.0,
+      "change": -11.94
      }
     ],
-    "graded": "2026-12-16T04:32:36.142638-05:00"
+    "graded": "2026-12-16T14:57:14.836109-05:00"
    }
   },
   {
