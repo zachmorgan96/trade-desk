@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:41:29+00:00",
+ "updated": "2026-12-16T09:32:33+00:00",
  "source": "Yahoo Finance daily closes; correlations of daily changes on common U.S. trading days",
  "pairs": [
   {
@@ -631,8 +631,8 @@
    "xUnit": "%",
    "yUnit": "%",
    "c20": -0.09,
-   "c60": -0.06,
-   "c250": 0.03,
+   "c60": -0.05,
+   "c250": 0.04,
    "bigThreshold": 1.51,
    "bigUp": {
     "days": 29,
@@ -640,17 +640,12 @@
     "hitRate": 52
    },
    "bigDown": {
-    "days": 34,
-    "avg": -0.36,
-    "hitRate": 53
+    "days": 33,
+    "avg": -0.33,
+    "hitRate": 52
    },
    "holding": "no clear link right now",
    "lastWeek": [
-    {
-     "date": "2026-12-07",
-     "x": -1.566,
-     "y": 9.947
-    },
     {
      "date": "2026-12-08",
      "x": 0.865,
@@ -670,9 +665,14 @@
      "date": "2026-12-11",
      "x": 1.26,
      "y": 1.431
+    },
+    {
+     "date": "2026-12-14",
+     "x": -1.369,
+     "y": -7.075
     }
    ],
-   "asOf": "2026-12-11"
+   "asOf": "2026-12-14"
   }
  ],
  "errors": []
