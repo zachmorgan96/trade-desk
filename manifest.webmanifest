@@ -1,8 +1,8 @@
 {
  "name": "Trader Lookout",
  "short_name": "Trader Lookout",
- "description": "Options trading journal and planner.",
- "start_url": "./",
+ "description": "A free trading journal for stocks and options.",
+ "start_url": "./app.html#journal",
  "scope": "./",
  "display": "standalone",
  "orientation": "any",
