@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16T20:51:34.713258-05:00",
+ "updated": "2026-12-17T16:38:29.160752-05:00",
  "source": "Yahoo Finance 5-minute and daily bars; lessons by the close review",
  "types": {
   "trend-up": "Rally all day",
@@ -10,9 +10,9 @@
   "chop": "Chop (up and down, going nowhere)"
  },
  "patterns": {
-  "days": 95,
+  "days": 96,
   "counts": {
-   "trend-up": 19,
+   "trend-up": 20,
    "trend-down": 25,
    "reversal-up": 5,
    "reversal-down": 6,
@@ -21,17 +21,17 @@
   "rows": [
    {
     "clue": "SPY broke the first 30-min range by 10:30, and SPY and QQQ agreed",
-    "days": 47,
+    "days": 48,
     "counts": {
-     "trend-up": 13,
+     "trend-up": 14,
      "trend-down": 14,
      "reversal-up": 1,
      "reversal-down": 2,
      "chop": 17
     },
-    "trendRate": 57,
-    "chopRate": 36,
-    "followedLeanRate": 49
+    "trendRate": 58,
+    "chopRate": 35,
+    "followedLeanRate": 50
    },
    {
     "clue": "No break of the first 30-min range by 10:30",
@@ -63,17 +63,17 @@
    },
    {
     "clue": "SPY on one side of VWAP all morning (0-1 crosses by 10:30)",
-    "days": 35,
+    "days": 36,
     "counts": {
-     "trend-up": 10,
+     "trend-up": 11,
      "trend-down": 8,
      "reversal-up": 3,
      "reversal-down": 3,
      "chop": 11
     },
-    "trendRate": 51,
+    "trendRate": 53,
     "chopRate": 31,
-    "followedLeanRate": 40
+    "followedLeanRate": 42
    },
    {
     "clue": "SPY and QQQ disagreed at 10:30",
@@ -91,17 +91,17 @@
    },
    {
     "clue": "First 30 minutes wide (half or more of a usual day's whole range)",
-    "days": 25,
+    "days": 26,
     "counts": {
-     "trend-up": 6,
+     "trend-up": 7,
      "trend-down": 6,
      "reversal-up": 0,
      "reversal-down": 2,
      "chop": 11
     },
-    "trendRate": 48,
-    "chopRate": 44,
-    "followedLeanRate": 36
+    "trendRate": 50,
+    "chopRate": 42,
+    "followedLeanRate": 38
    },
    {
     "clue": "First 30 minutes tight (under 27% of a usual day's range)",
@@ -119,17 +119,17 @@
    },
    {
     "clue": "Gap of 0.2%+ still open at 10:30",
-    "days": 58,
+    "days": 59,
     "counts": {
-     "trend-up": 15,
+     "trend-up": 16,
      "trend-down": 13,
      "reversal-up": 1,
      "reversal-down": 4,
      "chop": 25
     },
-    "trendRate": 48,
-    "chopRate": 43,
-    "followedLeanRate": 33
+    "trendRate": 49,
+    "chopRate": 42,
+    "followedLeanRate": 34
    },
    {
     "clue": "Gap of 0.2%+ already filled by 10:30",
@@ -161,31 +161,31 @@
    },
    {
     "clue": "Narrow market: equal-weight S&P lagging SPY by 0.2%+",
-    "days": 28,
+    "days": 29,
     "counts": {
-     "trend-up": 7,
+     "trend-up": 8,
      "trend-down": 5,
      "reversal-up": 1,
      "reversal-down": 4,
      "chop": 11
     },
-    "trendRate": 43,
-    "chopRate": 39,
-    "followedLeanRate": 29
+    "trendRate": 45,
+    "chopRate": 38,
+    "followedLeanRate": 31
    },
    {
     "clue": "VIX confirming stocks at 10:30 (SPY up with VIX down, or SPY down with VIX up)",
-    "days": 55,
+    "days": 56,
     "counts": {
-     "trend-up": 9,
+     "trend-up": 10,
      "trend-down": 18,
      "reversal-up": 1,
      "reversal-down": 2,
      "chop": 25
     },
-    "trendRate": 49,
+    "trendRate": 50,
     "chopRate": 45,
-    "followedLeanRate": 35
+    "followedLeanRate": 36
    },
    {
     "clue": "High-impact U.S. news that day",
@@ -204,7 +204,7 @@
   ]
  },
  "setupStats": {
-  "days": 33,
+  "days": 34,
   "day": [
    {
     "family": "Gap and go",
@@ -219,46 +219,46 @@
    },
    {
     "family": "Premarket level break",
-    "n": 40,
-    "followed": 21,
+    "n": 41,
+    "followed": 22,
     "small": 6,
     "faded": 12,
     "nobreak": 1,
-    "avgRun": 1.9,
-    "gapN": 39,
+    "avgRun": 1.94,
+    "gapN": 40,
     "gapFilled": 17
    },
    {
     "family": "Gap fill",
-    "n": 37,
-    "followed": 19,
+    "n": 38,
+    "followed": 20,
     "small": 7,
     "faded": 9,
     "nobreak": 2,
-    "avgRun": 2.74,
-    "gapN": 37,
+    "avgRun": 2.71,
+    "gapN": 38,
     "gapFilled": 6
    },
    {
     "family": "Opening range breakout",
-    "n": 12,
-    "followed": 6,
+    "n": 14,
+    "followed": 8,
     "small": 0,
     "faded": 4,
     "nobreak": 2,
-    "avgRun": 1.32,
-    "gapN": 9,
+    "avgRun": 2.11,
+    "gapN": 11,
     "gapFilled": 4
    },
    {
     "family": "Break and retest",
-    "n": 9,
-    "followed": 4,
+    "n": 10,
+    "followed": 5,
     "small": 2,
     "faded": 3,
     "nobreak": 0,
-    "avgRun": 2.33,
-    "gapN": 8,
+    "avgRun": 2.63,
+    "gapN": 9,
     "gapFilled": 2
    },
    {
@@ -355,7 +355,7 @@
    {
     "key": "since",
     "label": "Since 13 Nov (six morning checks)",
-    "days": 22,
+    "days": 23,
     "day": [
      {
       "family": "Gap and go",
@@ -370,47 +370,47 @@
      },
      {
       "family": "Premarket level break",
-      "n": 30,
-      "followed": 14,
+      "n": 31,
+      "followed": 15,
       "small": 6,
       "faded": 9,
       "nobreak": 1,
-      "avgRun": 1.77,
-      "gapN": 29,
+      "avgRun": 1.83,
+      "gapN": 30,
       "gapFilled": 14
      },
      {
       "family": "Gap fill",
-      "n": 21,
-      "followed": 13,
+      "n": 22,
+      "followed": 14,
       "small": 6,
       "faded": 1,
       "nobreak": 1,
-      "avgRun": 2.82,
-      "gapN": 21,
+      "avgRun": 2.75,
+      "gapN": 22,
       "gapFilled": 5
      },
      {
-      "family": "Break and retest",
-      "n": 8,
-      "followed": 3,
-      "small": 2,
-      "faded": 3,
-      "nobreak": 0,
-      "avgRun": 1.86,
-      "gapN": 8,
-      "gapFilled": 2
-     },
-     {
       "family": "Opening range breakout",
-      "n": 7,
-      "followed": 4,
+      "n": 9,
+      "followed": 6,
       "small": 0,
       "faded": 3,
       "nobreak": 0,
-      "avgRun": 1.41,
-      "gapN": 4,
+      "avgRun": 2.44,
+      "gapN": 6,
       "gapFilled": 1
+     },
+     {
+      "family": "Break and retest",
+      "n": 9,
+      "followed": 4,
+      "small": 2,
+      "faded": 3,
+      "nobreak": 0,
+      "avgRun": 2.24,
+      "gapN": 9,
+      "gapFilled": 2
      },
      {
       "family": "Sympathy",
@@ -641,6 +641,357 @@
   }
  },
  "days": [
+  {
+   "measured": {
+    "date": "2026-12-17",
+    "type": "trend-up",
+    "typeLabel": "Rally all day",
+    "spy": {
+     "open": 704.91,
+     "high": 719.23,
+     "low": 704.86,
+     "close": 719.09,
+     "prevClose": 696.15,
+     "change": 3.295,
+     "openToClose": 2.012,
+     "rangePct": 2.064,
+     "usualRangePct": 1.767,
+     "rangeVsUsual": 1.17,
+     "closeLocation": 0.99,
+     "highAt": "15:55",
+     "lowAt": "09:30",
+     "vwapCrosses": 0,
+     "pctAboveVwapAfter10": 100
+    },
+    "expectedMovePct": 1.497,
+    "actualMoveVsExpected": 2.2,
+    "rangeVsExpected": 1.38,
+    "openingRange": {
+     "high": 711.03,
+     "low": 704.86,
+     "widthPct": 0.886,
+     "widthVsExpected": 0.59,
+     "widthVsUsual": 0.5,
+     "breakout": {
+      "side": "up",
+      "time": "10:05",
+      "held": true
+     }
+    },
+    "gap": {
+     "pct": 1.258,
+     "filled": false,
+     "filledAt": null
+    },
+    "levels": [
+     {
+      "name": "Yesterday's high",
+      "price": 698.62,
+      "touched": false,
+      "result": "not reached"
+     },
+     {
+      "name": "Yesterday's low",
+      "price": 687.76,
+      "touched": false,
+      "result": "not reached"
+     },
+     {
+      "name": "Yesterday's close",
+      "price": 696.15,
+      "touched": false,
+      "result": "not reached"
+     }
+    ],
+    "clues": {
+     "10:00": {
+      "spy": {
+       "last": 710.82,
+       "vsOpen": 0.838,
+       "vsPrevClose": 2.107,
+       "vwap": 707.81,
+       "aboveVwap": true,
+       "vwapCrosses": 0
+      },
+      "qqq": {
+       "last": 657.52,
+       "vsOpen": 1.042,
+       "vsPrevClose": 2.907,
+       "vwap": 653.86,
+       "aboveVwap": true,
+       "vwapCrosses": 0
+      },
+      "rsp": {
+       "last": 210.9,
+       "vsOpen": 0.476,
+       "vsPrevClose": 0.928
+      },
+      "iwm": {
+       "last": 262.58,
+       "vsOpen": 0.788,
+       "vsPrevClose": 1.564
+      },
+      "vix": {
+       "last": 21.42,
+       "vsPrevClose": -9.886
+      },
+      "oil": {
+       "last": 80.4,
+       "vsPrevClose": 2.63
+      },
+      "tnx": {
+       "last": 4.975,
+       "vsPrevClose": 1.634,
+       "bpChange": 8.0
+      },
+      "agree": true,
+      "breadthGap": -0.362
+     },
+     "10:30": {
+      "spy": {
+       "last": 711.9,
+       "vsOpen": 0.992,
+       "vsPrevClose": 2.262,
+       "vwap": 710.45,
+       "aboveVwap": true,
+       "vwapCrosses": 0
+      },
+      "qqq": {
+       "last": 658.61,
+       "vsOpen": 1.211,
+       "vsPrevClose": 3.079,
+       "vwap": 655.49,
+       "aboveVwap": true,
+       "vwapCrosses": 0
+      },
+      "rsp": {
+       "last": 211.43,
+       "vsOpen": 0.729,
+       "vsPrevClose": 1.182
+      },
+      "iwm": {
+       "last": 263.0,
+       "vsOpen": 0.948,
+       "vsPrevClose": 1.725
+      },
+      "vix": {
+       "last": 21.25,
+       "vsPrevClose": -10.602
+      },
+      "oil": {
+       "last": 80.45,
+       "vsPrevClose": 2.693
+      },
+      "tnx": {
+       "last": 4.967,
+       "vsPrevClose": 1.471,
+       "bpChange": 7.2
+      },
+      "agree": true,
+      "breadthGap": -0.263,
+      "orBreak": "up",
+      "gapFilled": false
+     }
+    },
+    "summary": "Rally all day. SPY closed +3.29% on the day (+2.01% from the open). High-to-low it moved 2.06%, about a normal range (1.2x the last 20 days). It broke the first 30 minutes' range up at 10:05 and that break held into the close. It crossed VWAP 0 times.",
+    "usEvents": []
+   },
+   "written": {
+    "briefLean": "A chip-led second-day relief bounce (SMH +3.5%, SPY +1.3% premarket), with Lutnick's 9:00 hearing and Micron's report after the close as the risks; it asked SPY to hold Wednesday's 696.09 close and chips to keep their gap past 10:00.",
+    "verdict": "held",
+    "whatHappened": "SPY gapped up 1.26% and opened 704.91, which was the day's low (9:30). It broke the first 30 minutes' range (704.86-711.03) up at 10:05 and held it, crossing VWAP 0 times, and closed at its 3:55 high area, 719.09 (+3.29%, +2.01% from the open), 2.2 times the expected move.",
+    "why": "Chips drove it: Nvidia +11.9% on a cloud business-model report while Lutnick's hearing brought no new export crackdown, and SMH +8.3%, XLK +5.7%. A 10-year up about 8 bp to 4.97% and WTI above $80 did not slow it; VIX fell 14% to 20.4 and staples (+0.3%) lagged.",
+    "earliestClue": "By 10:00 every clue agreed: SPY +0.84% from the open and above VWAP with no crosses, QQQ +1.04%, IWM +0.79%, VIX -9.9%, and the gap far from filled; the opening-range break up came at 10:05.",
+    "lesson": "When the open is the low, SPY never returns to VWAP, VIX falls hard and QQQ, IWM and equal-weight all agree by 10:00, treat it as a trend day: the opening-range break is the trigger, and rising yields alone are not a reason to fade it.",
+    "by": "Close review routine"
+   },
+   "setups": {
+    "day": [
+     {
+      "symbol": "MU",
+      "setup": "Premarket high/low break",
+      "pmHigh": "834.20",
+      "pmLow": "816.98",
+      "prevClose": "801.79",
+      "gap": "+2.40%",
+      "target": "calls: let the opening range set it (above Wednesday's 811.11 high already); puts: Wednesday's 811.11 high, then the 801.79 close",
+      "ticker": "MU",
+      "family": "Premarket level break",
+      "open": 816.3,
+      "high": 863.78,
+      "low": 811.67,
+      "close": 862.47,
+      "openToClose": 5.66,
+      "gapPct": 1.81,
+      "gapFilled": false,
+      "breaks": [
+       {
+        "side": "up",
+        "level": 834.2,
+        "time": "11:25",
+        "entry": 834.2,
+        "run": 3.55,
+        "runBeforeFail": 3.55,
+        "failedAt": null,
+        "closedBeyond": true
+       },
+       {
+        "side": "down",
+        "level": 816.98,
+        "time": "09:30",
+        "entry": 816.3,
+        "run": 0.57,
+        "runBeforeFail": 0.0,
+        "failedAt": "09:30",
+        "closedBeyond": false
+       }
+      ],
+      "best": "up",
+      "result": "followed"
+     },
+     {
+      "symbol": "NVDA",
+      "setup": "Opening range breakout (15 minutes)",
+      "pmHigh": "130.50",
+      "pmLow": "128.02",
+      "prevClose": "123.28",
+      "gap": "+4.67%",
+      "target": "calls: let the opening range set it; puts: Wednesday's 124.44 high (the gap edge), then the 123.28 close",
+      "ticker": "NVDA",
+      "family": "Opening range breakout",
+      "open": 132.09,
+      "high": 138.46,
+      "low": 131.57,
+      "close": 137.95,
+      "openToClose": 4.44,
+      "gapPct": 7.15,
+      "gapFilled": false,
+      "breaks": [
+       {
+        "side": "up",
+        "level": 130.5,
+        "time": "09:30",
+        "entry": 132.09,
+        "run": 4.82,
+        "runBeforeFail": 4.82,
+        "failedAt": null,
+        "closedBeyond": true
+       }
+      ],
+      "best": "up",
+      "result": "followed"
+     },
+     {
+      "symbol": "AMD",
+      "setup": "Opening range breakout (15 minutes)",
+      "pmHigh": "475.05",
+      "pmLow": "467.21",
+      "prevClose": "454.45",
+      "gap": "+3.64%",
+      "target": "calls: let the opening range set it; puts: Wednesday's 460.44 high, then the 454.45 close",
+      "ticker": "AMD",
+      "family": "Opening range breakout",
+      "open": 473.09,
+      "high": 509.38,
+      "low": 471.96,
+      "close": 507.27,
+      "openToClose": 7.22,
+      "gapPct": 4.1,
+      "gapFilled": false,
+      "breaks": [
+       {
+        "side": "up",
+        "level": 475.05,
+        "time": "09:30",
+        "entry": 475.05,
+        "run": 7.23,
+        "runBeforeFail": 7.23,
+        "failedAt": null,
+        "closedBeyond": true
+       }
+      ],
+      "best": "up",
+      "result": "followed"
+     },
+     {
+      "symbol": "SNDK",
+      "setup": "Gap fill",
+      "pmHigh": "97.25",
+      "pmLow": "94.50",
+      "prevClose": "92.01",
+      "gap": "+5.38%",
+      "target": "puts: Wednesday's 92.57 high (the gap edge), then the 92.01 close; calls: let the opening range set it",
+      "ticker": "SNDK",
+      "family": "Gap fill",
+      "open": 96.13,
+      "high": 98.44,
+      "low": 93.1,
+      "close": 96.58,
+      "openToClose": 0.47,
+      "gapPct": 4.48,
+      "gapFilled": false,
+      "breaks": [
+       {
+        "side": "up",
+        "level": 97.25,
+        "time": "09:30",
+        "entry": 97.25,
+        "run": 1.22,
+        "runBeforeFail": 0.0,
+        "failedAt": "09:30",
+        "closedBeyond": false
+       },
+       {
+        "side": "down",
+        "level": 94.5,
+        "time": "09:40",
+        "entry": 94.5,
+        "run": 1.48,
+        "runBeforeFail": 1.48,
+        "failedAt": "09:45",
+        "closedBeyond": false
+       }
+      ],
+      "best": "down",
+      "result": "followed"
+     },
+     {
+      "symbol": "AVGO",
+      "setup": "Break and retest",
+      "pmHigh": "368.95",
+      "pmLow": "363.02",
+      "prevClose": "360.68",
+      "gap": "+2.03%",
+      "target": "calls: let the opening range set it; puts: the 363.02 premarket low, then the 360.68 close",
+      "ticker": "AVGO",
+      "family": "Break and retest",
+      "open": 369.91,
+      "high": 389.64,
+      "low": 368.0,
+      "close": 389.05,
+      "openToClose": 5.17,
+      "gapPct": 2.56,
+      "gapFilled": false,
+      "breaks": [
+       {
+        "side": "up",
+        "level": 368.95,
+        "time": "09:30",
+        "entry": 369.91,
+        "run": 5.33,
+        "runBeforeFail": 5.33,
+        "failedAt": null,
+        "closedBeyond": true
+       }
+      ],
+      "best": "up",
+      "result": "followed"
+     }
+    ],
+    "swing": [],
+    "graded": "2026-12-17T16:36:25.895259-05:00"
+   }
+  },
   {
    "measured": {
     "date": "2026-12-16",
@@ -5107,22 +5458,22 @@
       "confirmSide": "above",
       "invalidLevel": 248.45,
       "invalidSide": "below",
-      "days": 12,
+      "days": 14,
       "status": "confirmed",
       "statusDate": "2026-12-01",
       "statusClose": 262.48,
       "after": {
        "entry": 262.48,
        "riskPct": 5.35,
-       "days": 10,
+       "days": 12,
        "outcome": "open",
        "bestPct": 1.72,
-       "worstPct": -5.06,
-       "nowPct": -4.42
+       "worstPct": -6.45,
+       "nowPct": -1.16
       },
-      "lastDate": "2026-12-15",
-      "lastClose": 250.87,
-      "change": -1.28
+      "lastDate": "2026-12-17",
+      "lastClose": 259.43,
+      "change": 2.09
      },
      {
       "symbol": "META",
@@ -5136,23 +5487,23 @@
       "confirmSide": "above",
       "invalidLevel": 620.8,
       "invalidSide": "below",
-      "days": 12,
+      "days": 14,
       "status": "confirmed",
       "statusDate": "2026-12-01",
       "statusClose": 647.97,
       "after": {
        "entry": 647.97,
        "riskPct": 4.19,
-       "days": 10,
+       "days": 12,
        "outcome": "worked",
        "outcomeDate": "2026-12-11",
        "bestPct": 6.18,
        "worstPct": -3.94,
-       "nowPct": 1.5
+       "nowPct": 8.62
       },
-      "lastDate": "2026-12-15",
-      "lastClose": 657.72,
-      "change": 4.57
+      "lastDate": "2026-12-17",
+      "lastClose": 703.8,
+      "change": 11.9
      },
      {
       "symbol": "DLTR",
@@ -5166,14 +5517,14 @@
       "confirmSide": "above",
       "invalidLevel": 139.77,
       "invalidSide": "below",
-      "days": 12,
+      "days": 14,
       "status": "waiting",
-      "lastDate": "2026-12-15",
-      "lastClose": 142.38,
-      "change": -4.14
+      "lastDate": "2026-12-17",
+      "lastClose": 147.5,
+      "change": -0.69
      }
     ],
-    "graded": "2026-12-16T20:51:34.705747-05:00"
+    "graded": "2026-12-17T16:36:26.943610-05:00"
    }
   },
   {
@@ -5546,14 +5897,14 @@
       "confirmSide": "above",
       "invalidLevel": 139.77,
       "invalidSide": "below",
-      "days": 14,
+      "days": 16,
       "status": "waiting",
-      "lastDate": "2026-12-15",
-      "lastClose": 142.38,
-      "change": -7.93
+      "lastDate": "2026-12-17",
+      "lastClose": 147.5,
+      "change": -4.62
      }
     ],
-    "graded": "2026-12-16T20:51:34.197976-05:00"
+    "graded": "2026-12-17T16:36:26.588873-05:00"
    }
   },
   {
@@ -5944,14 +6295,14 @@
       "confirmSide": "above",
       "invalidLevel": 139.77,
       "invalidSide": "below",
-      "days": 15,
+      "days": 17,
       "status": "waiting",
-      "lastDate": "2026-12-15",
-      "lastClose": 142.38,
-      "change": 2.36
+      "lastDate": "2026-12-17",
+      "lastClose": 147.5,
+      "change": 6.04
      }
     ],
-    "graded": "2026-12-16T20:51:34.196849-05:00"
+    "graded": "2026-12-17T16:36:26.586877-05:00"
    }
   },
   {
@@ -6697,23 +7048,23 @@
       "confirmSide": "above",
       "invalidLevel": 123.27,
       "invalidSide": "below",
-      "days": 17,
+      "days": 19,
       "status": "confirmed",
       "statusDate": "2026-11-23",
       "statusClose": 129.58,
       "after": {
        "entry": 129.58,
        "riskPct": 4.87,
-       "days": 15,
+       "days": 17,
        "outcome": "failed",
        "outcomeDate": "2026-12-14",
        "bestPct": 2.79,
        "worstPct": -5.84,
-       "nowPct": -7.12
+       "nowPct": -7.3
       },
-      "lastDate": "2026-12-15",
-      "lastClose": 120.36,
-      "change": -4.51
+      "lastDate": "2026-12-17",
+      "lastClose": 120.12,
+      "change": -4.7
      },
      {
       "symbol": "INTU",
@@ -6727,25 +7078,25 @@
       "confirmSide": "below",
       "invalidLevel": 302.59,
       "invalidSide": "above",
-      "days": 17,
+      "days": 19,
       "status": "confirmed",
       "statusDate": "2026-11-20",
       "statusClose": 270.44,
       "after": {
        "entry": 270.44,
        "riskPct": 11.89,
-       "days": 16,
+       "days": 18,
        "outcome": "open",
        "bestPct": 2.7,
        "worstPct": -7.5,
-       "nowPct": -0.95
+       "nowPct": -1.32
       },
-      "lastDate": "2026-12-15",
-      "lastClose": 273.0,
-      "change": -11.94
+      "lastDate": "2026-12-17",
+      "lastClose": 274.02,
+      "change": -11.61
      }
     ],
-    "graded": "2026-12-16T20:51:33.971924-05:00"
+    "graded": "2026-12-17T16:36:26.356393-05:00"
    }
   },
   {
