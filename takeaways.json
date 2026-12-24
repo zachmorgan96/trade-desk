@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T16:40:04.509941-05:00",
+ "updated": "2026-12-24T16:40:14.746116-05:00",
  "source": "Yahoo Finance 5-minute and daily bars; lessons by the close review",
  "types": {
   "trend-up": "Rally all day",
@@ -287,8 +287,8 @@
   "swing": {
    "confirmed": 18,
    "invalidated": 27,
-   "waiting": 2,
-   "expired": 2
+   "waiting": 1,
+   "expired": 3
   },
   "swingIdeas": {
    "ideas": 37,
@@ -6774,22 +6774,22 @@
       "confirmSide": "above",
       "invalidLevel": 248.45,
       "invalidSide": "below",
-      "days": 17,
+      "days": 19,
       "status": "confirmed",
       "statusDate": "2026-12-01",
       "statusClose": 262.48,
       "after": {
        "entry": 262.48,
        "riskPct": 5.35,
-       "days": 15,
+       "days": 17,
        "outcome": "open",
-       "bestPct": 4.13,
+       "bestPct": 4.99,
        "worstPct": -6.45,
-       "nowPct": 4.1
+       "nowPct": 4.47
       },
-      "lastDate": "2026-12-23",
-      "lastClose": 273.24,
-      "change": 7.52
+      "lastDate": "2026-12-24",
+      "lastClose": 274.21,
+      "change": 7.91
      },
      {
       "symbol": "META",
@@ -6803,23 +6803,23 @@
       "confirmSide": "above",
       "invalidLevel": 620.8,
       "invalidSide": "below",
-      "days": 17,
+      "days": 19,
       "status": "confirmed",
       "statusDate": "2026-12-01",
       "statusClose": 647.97,
       "after": {
        "entry": 647.97,
        "riskPct": 4.19,
-       "days": 15,
+       "days": 17,
        "outcome": "worked",
        "outcomeDate": "2026-12-11",
        "bestPct": 6.18,
        "worstPct": -3.94,
-       "nowPct": 12.69
+       "nowPct": 13.72
       },
-      "lastDate": "2026-12-23",
-      "lastClose": 730.22,
-      "change": 16.1
+      "lastDate": "2026-12-24",
+      "lastClose": 736.89,
+      "change": 17.16
      },
      {
       "symbol": "DLTR",
@@ -6833,14 +6833,14 @@
       "confirmSide": "above",
       "invalidLevel": 139.77,
       "invalidSide": "below",
-      "days": 17,
+      "days": 19,
       "status": "waiting",
-      "lastDate": "2026-12-23",
-      "lastClose": 148.06,
-      "change": -0.32
+      "lastDate": "2026-12-24",
+      "lastClose": 147.31,
+      "change": -0.82
      }
     ],
-    "graded": "2026-12-23T16:36:59.045168-05:00"
+    "graded": "2026-12-24T16:36:24.923426-05:00"
    }
   },
   {
@@ -7213,14 +7213,14 @@
       "confirmSide": "above",
       "invalidLevel": 139.77,
       "invalidSide": "below",
-      "days": 19,
-      "status": "waiting",
+      "days": 20,
+      "status": "expired",
       "lastDate": "2026-12-23",
       "lastClose": 148.06,
       "change": -4.26
      }
     ],
-    "graded": "2026-12-23T16:36:58.672601-05:00"
+    "graded": "2026-12-24T16:36:24.535364-05:00"
    }
   },
   {
