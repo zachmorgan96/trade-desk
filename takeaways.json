@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T16:40:14.746116-05:00",
+ "updated": "2026-12-25T16:38:52.610296-05:00",
  "source": "Yahoo Finance 5-minute and daily bars; lessons by the close review",
  "types": {
   "trend-up": "Rally all day",
@@ -6783,7 +6783,7 @@
        "riskPct": 5.35,
        "days": 17,
        "outcome": "open",
-       "bestPct": 4.99,
+       "bestPct": 5.0,
        "worstPct": -6.45,
        "nowPct": 4.47
       },
@@ -6840,7 +6840,7 @@
       "change": -0.82
      }
     ],
-    "graded": "2026-12-24T16:36:24.923426-05:00"
+    "graded": "2026-12-25T16:37:03.509639-05:00"
    }
   },
   {
