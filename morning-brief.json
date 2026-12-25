@@ -1,21 +1,21 @@
 {
  "version": 1,
- "date": "2026-12-24",
- "slot": "close",
- "slotLabel": "Close review",
- "time": "16:35",
- "generated": "2026-12-24T16:35:45.286780-05:00",
+ "date": "2026-12-25",
+ "slot": "morning",
+ "slotLabel": "Morning brief",
+ "time": "08:14",
+ "generated": "2026-12-25T08:14:01.064762-05:00",
  "prices": [
   {
    "name": "VIX",
    "last": "14.82",
-   "change": "▼ -0.86 (-5.48%) · open -3.89%",
-   "asOf": "1:15 PM ET"
+   "change": "• +0.00 (+0.00%)",
+   "asOf": "?"
   },
   {
    "name": "US10 (10-yr note futures)",
    "last": "105.89",
-   "change": "• +0.00 (+0.00%) · open -0.06%",
+   "change": "• +0.00 (+0.00%)",
    "asOf": "1:00 PM ET"
   },
   {
@@ -27,78 +27,234 @@
   {
    "name": "Crude oil (WTI)",
    "last": "80.58",
-   "change": "▼ -0.71 (-0.87%) · open +0.27%",
+   "change": "▼ -0.35 (-0.43%)",
    "asOf": "1:00 PM ET"
   },
   {
    "name": "SPY",
-   "last": "739.54",
-   "change": "▲ +5.10 (+0.70%) · open +0.40%",
-   "asOf": "4:25 PM ET"
+   "last": "739.84",
+   "change": "▲ +5.40 (+0.74%)",
+   "asOf": "4:59 PM ET"
   },
   {
    "name": "QQQ",
-   "last": "679.52",
-   "change": "▲ +2.26 (+0.33%) · open +0.07%",
-   "asOf": "4:20 PM ET"
+   "last": "679.75",
+   "change": "▲ +2.49 (+0.37%)",
+   "asOf": "4:59 PM ET"
+  },
+  {
+   "name": "US2Y yield (futures)",
+   "last": "4.82",
+   "change": "• +0.00 (+0.00%)",
+   "asOf": "?"
+  },
+  {
+   "name": "US30Y yield",
+   "last": "5.434%",
+   "change": "▲ +0.008 (+0.15%)",
+   "asOf": "2:00 PM ET"
+  },
+  {
+   "name": "Brent crude",
+   "last": "87.78",
+   "change": "▼ -0.44 (-0.50%)",
+   "asOf": "1:00 PM ET"
+  },
+  {
+   "name": "US dollar index",
+   "last": "106.05",
+   "change": "▼ -0.01 (-0.01%)",
+   "asOf": "1:00 PM ET"
+  },
+  {
+   "name": "Gold",
+   "last": "3,646.10",
+   "change": "▼ -0.60 (-0.02%)",
+   "asOf": "1:00 PM ET"
+  },
+  {
+   "name": "IWM (small caps)",
+   "last": "268.10",
+   "change": "▲ +1.33 (+0.50%)",
+   "asOf": "4:55 PM ET"
   }
  ],
  "events": [],
  "macro": [
   {
    "source": "Investing.com (Reuters)",
-   "time": "12:57 PM",
-   "text": "Trump says he will sign the bill restricting China's access to AI chips; China warns of resolute countermeasures.",
+   "time": "Fri 7:30 AM",
+   "text": "Trump says he will sign the bill restricting China's access to advanced AI chips, 'soon, as it gets sent to me'. China's commerce ministry: it will 'assuredly take resolute countermeasures' if it becomes law; Reuters says a rare-earth export ban is an option.",
    "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
   },
   {
-   "source": "BBC Business",
-   "time": "10:28 AM",
-   "text": "Imperial Brands set to leave the UK stock market in a ~£30bn takeover by Altria and Japan Tobacco.",
-   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+   "source": "NBC News",
+   "time": "Thu",
+   "text": "The Export Controls Modernization Act passed both chambers unanimously; chip stocks fell after Trump's comments (ASML -1.5%; Marvell, Intel, Applied Materials, Arm, Micron, AMD lower); Nvidia closed slightly higher.",
+   "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
   },
   {
    "source": "Investing.com",
-   "time": "2:12 PM",
-   "text": "Factbox: major chip-gear makers face revenue risks from tighter US curbs on China.",
-   "url": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026"
+   "time": "Thu 11:24 PM",
+   "text": "Chinese rare-earth stocks rally as the US chip curbs raise retaliation risk; MP is +3.4% in US after-hours trade (42.99 vs a 41.56 close).",
+   "url": "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061"
+  },
+  {
+   "source": "Price feed",
+   "time": "Thu close",
+   "text": "Bonds and the dollar: 10-year 5.03%, 30-year 5.43%, dollar index 106.05; a January Fed hike is about 83-85% priced (CME FedWatch, as reported Thursday). Gold 3,646 (flat). Fed minutes Wed Dec 30."
+  },
+  {
+   "source": "Price feed / FT",
+   "time": "Thu close",
+   "text": "Oil soft: WTI 80.58 (-0.9% Thursday), Brent 87.78, with no new Iran or supply headline overnight. The FT says energy-importing countries paid $680bn extra for fuel in 2026.",
+   "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
   },
   {
    "source": "Investing.com",
-   "time": "2:00 PM",
-   "text": "CFTC speculative positions data due Friday as markets observe Christmas.",
-   "url": "https://www.investing.com/news/stock-market-news/cftc-speculative-positions-data-due-friday-as-markets-observe-christmas-93CH-5104020"
+   "time": "Fri 1:18 AM",
+   "text": "China plans higher fiscal spending in 2027 to support growth; Japan's Nikkei closed -0.59%. Most other big markets are shut for Christmas.",
+   "url": "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069"
   }
  ],
  "bigNames": [
   {
-   "symbol": "NVDA / AMD / MU",
-   "move": "+0.7% / -1.3% / -1.3%",
-   "text": "Trump told NBC he will sign the chip export bill (no date set); China's embassy warned of countermeasures. MU and AMD made their lows in the last five minutes.",
-   "source": "Investing.com (Reuters)",
-   "time": "12:57 PM",
-   "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
-  },
-  {
-   "symbol": "MP",
-   "move": "+1.9%",
-   "text": "Rare earths reversed the morning's -6% gap, mostly by 10:50; later reports said Trump dropped his veto threat, and Beijing has weighed a rare-earth ban if the bill becomes law.",
-   "source": "Stocktwits via Yahoo Finance",
-   "time": "3:35 PM",
-   "url": "https://finance.yahoo.com/technology/ai/articles/trump-reportedly-backs-down-veto-203618060.html"
-  },
-  {
    "symbol": "MO",
-   "move": "+0.8%",
-   "text": "Imperial Brands set to leave the UK market in a ~£30bn takeover by Altria and Japan Tobacco, ahead of the 5 p.m. London deadline.",
-   "source": "BBC Business",
-   "time": "10:28 AM",
-   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+   "move": "+0.5% after hours",
+   "text": "Altria and Japan Tobacco raised their Imperial Brands proposal to 40 pounds a share (about 30.2bn pounds), 'best and final'; Imperial's board is 'minded to recommend' it. Deadline for a firm offer moved to Jan 15. Imperial +4.9%, JT +1.3%.",
+   "source": "Investing.com",
+   "time": "Fri 12:38 AM",
+   "url": "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066"
   }
  ],
- "read": "A quiet, mildly risk-on half day, as the morning expected. SPY opened +0.3%, set its 736.28 low in the first five minutes and closed near 739.30 (+0.66%). ORCL and NVDA calls sides triggered; TSLA and MU puts sides triggered, MU late (755.28 at 12:55). Chips slipped into the bell on Trump's plan to sign the chip bill. Money went to software, energy, health care and financials. Next session: Monday Dec 28.",
- "tomorrow": [],
- "readthroughNext": [],
+ "read": "Closed for Christmas; the next session is Monday, Dec 28 (full day). Thursday's half day was mildly risk-on: SPY closed about 739.30 (+0.7%), QQQ +0.5%, IWM +0.5%, VIX 14.82. No red events today. The week ahead: Fed minutes Wed Dec 30, markets closed Fri Jan 1. No day-trade setups today. Monday, wait for the 15-minute range: a weekend China headline could gap chips. No swing passed.",
+ "readthrough": {
+  "reporters": [],
+  "rows": [],
+  "note": "No mapped company reported; Monday's moves will come from the chip export bill and China's reply (chips and rare earths) and year-end flows, not earnings."
+ },
+ "flows": [
+  {
+   "symbol": "XLRE",
+   "name": "Real estate",
+   "premarket": 1.28,
+   "yesterday": 1.19,
+   "d5": 2.17,
+   "d20": 2.99
+  },
+  {
+   "symbol": "XLF",
+   "name": "Financials",
+   "premarket": 1.26,
+   "yesterday": 1.04,
+   "d5": 3.41,
+   "d20": -0.73
+  },
+  {
+   "symbol": "XLV",
+   "name": "Health care",
+   "premarket": 1.17,
+   "yesterday": 0.96,
+   "d5": 2.07,
+   "d20": -1.2
+  },
+  {
+   "symbol": "IGV",
+   "name": "Software",
+   "premarket": 1.08,
+   "yesterday": 1.25,
+   "d5": 3.63,
+   "d20": 10.37
+  },
+  {
+   "symbol": "XLC",
+   "name": "Communication",
+   "premarket": 0.93,
+   "yesterday": 1.21,
+   "d5": 6.22,
+   "d20": 12.0
+  },
+  {
+   "symbol": "XLE",
+   "name": "Energy",
+   "premarket": 0.88,
+   "yesterday": 0.88,
+   "d5": 5.78,
+   "d20": 1.94
+  },
+  {
+   "symbol": "XLB",
+   "name": "Materials",
+   "premarket": 0.85,
+   "yesterday": 0.85,
+   "d5": 2.6,
+   "d20": -2.89
+  },
+  {
+   "symbol": "XLP",
+   "name": "Consumer staples",
+   "premarket": 0.84,
+   "yesterday": 0.72,
+   "d5": 1.12,
+   "d20": -3.56
+  },
+  {
+   "symbol": "XLU",
+   "name": "Utilities (power)",
+   "premarket": 0.74,
+   "yesterday": 0.78,
+   "d5": 2.27,
+   "d20": 0.18
+  },
+  {
+   "symbol": "XLI",
+   "name": "Industrials",
+   "premarket": 0.59,
+   "yesterday": 0.65,
+   "d5": 3.68,
+   "d20": 4.12
+  },
+  {
+   "symbol": "IWM",
+   "name": "Small caps",
+   "premarket": 0.5,
+   "yesterday": 0.49,
+   "d5": 1.19,
+   "d20": -0.3
+  },
+  {
+   "symbol": "XLY",
+   "name": "Consumer discretionary",
+   "premarket": 0.35,
+   "yesterday": 0.52,
+   "d5": 3.16,
+   "d20": 1.29
+  },
+  {
+   "symbol": "ARKK",
+   "name": "High-growth tech",
+   "premarket": 0.34,
+   "yesterday": 0.6,
+   "d5": 2.97,
+   "d20": 14.61
+  },
+  {
+   "symbol": "XLK",
+   "name": "Technology",
+   "premarket": 0.21,
+   "yesterday": 0.45,
+   "d5": 1.26,
+   "d20": 7.56
+  },
+  {
+   "symbol": "SMH",
+   "name": "Semiconductors",
+   "premarket": -0.93,
+   "yesterday": -0.67,
+   "d5": -4.19,
+   "d20": 6.2
+  }
+ ],
  "sentiment": {
   "asOf": "2026-12-24",
   "score": 79,
@@ -1572,8 +1728,229 @@
   ],
   "bounceOn": false,
   "washed": [],
-  "read": "The mood rose from 71 to 79, the high of a run that began at 27 on Dec 15. The open was bought at once (SPY never broke its 736.28 first-bar low), and software, health care, financials and energy gained 0.9-1.1% on almost no news. The one real headline, Trump saying he will sign the chip bill with China warning of countermeasures, didn't move the index but weighed on chips (SMH -0.7%, MU and AMD -1.3%, lows in the last five minutes). Rare earths reversed: MP from 36.80 at the open to +1.9%.",
-  "positioned": "Comfortably long into the holiday: VIX 14.8, fear curve 0.79, junk bonds firm, only 26% of big stocks under their 20-day average. Money is spread across sectors, not hiding in defensives. Chips are the one place traders are trimming, with the bill and China's reply the open question.",
-  "surprise": "A Chinese countermeasure over the long weekend (a rare-earth ban or action against US chip firms) would hit a lightly hedged crowd. It would show first in chips opening under today's lows (MU 755.28, NVDA 139.88) and SPY losing 736.28. The other side: if the reply is mild, chips catch up, with NVDA back above 143.57."
- }
+  "read": "Extreme greed (79), up from 71 Wednesday and 27 on Dec 15: one of the fastest swings in this record. How prices took the news is the main read. Thursday's one real headline, Trump saying he will sign the chip export bill despite China's threat of \"resolute countermeasures\", didn't dent the index: SPY bought its 736.28 first-bar low and closed +0.7%. It hit chips only at the edges (SMH -0.7%, MU and AMD -1.3%, ASML -1.5%) and NVDA still closed +0.7%. Bad news is being absorbed, which is how a strong, crowded market behaves. The test comes Monday, after three days in which China can answer.",
+  "positioned": "Long and lightly hedged into the year-end: VIX 14.8, the fear curve 0.79, junk bonds firm and only 26% of big stocks under their 20-day average. Money is spread across software, communication, real estate, financials and health care rather than hiding in defensives. Chips are the one place traders are trimming (SMH -4.2% in 5 days while every other sector ETF is up).",
+  "surprise": "A concrete Chinese step over the weekend (a rare-earth ban, or action against US chip firms) would hit an unhedged crowd. The first sign would be chips opening under Thursday's lows (NVDA 139.88, MU 755.28, AMD 478.03) and SPY losing Thursday's 736.28 low. The other side: if China's answer stays verbal, chips could catch up with the rest of the market, with NVDA back above Thursday's 143.57 high."
+ },
+ "pricedIn": {
+  "priced": [
+   {
+    "what": "A January Fed hike",
+    "why": "CME FedWatch odds were about 83-85% for a quarter-point hike at the Jan 26-27 meeting as of Thursday, with the 10-year at 5.03%. Wednesday's hotter core PCE (3.4% y/y vs 3.3% expected) barely moved that."
+   },
+   {
+    "what": "Trump signing the chip export bill",
+    "why": "He told NBC on Thursday he will sign it \"soon, as it gets sent to me\". The tape barely flinched: SPY still closed +0.7% and SMH only -0.7%, with NVDA +0.7%."
+   },
+   {
+    "what": "A calm holiday week",
+    "why": "VIX is 14.82 and the fear curve 0.79 (no rush for protection); junk bonds are firm (+1.4% vs Treasuries in 10 days). Weekly options price only about 1.1-1.4% by Monday in AMZN, GOOGL and META."
+   }
+  ],
+  "notPriced": [
+   {
+    "what": "China's actual countermeasure",
+    "why": "China's commerce ministry said Friday it will \"assuredly take resolute countermeasures\" if the bill becomes law, and Reuters reported a possible rare-earth export ban. Chips fell only 0.7% Thursday, so a concrete step would be new information."
+   },
+   {
+    "what": "Rare earths repricing the China risk",
+    "why": "Chinese rare-earth stocks rallied overnight on the retaliation risk and MP is +3.4% after hours (42.99 vs a 41.56 close), only a day after the truce took the premium out. The move says the market had not settled on this risk."
+   },
+   {
+    "what": "The Fed minutes on Dec 30",
+    "why": "A January hike is ~85% priced, but the minutes of the Dec 9 hike are still ahead (Wednesday, 2 p.m.). Talk of a bigger step or of a pause after January would be new information with the 10-year at 5.03%."
+   },
+   {
+    "what": "A firm Imperial Brands offer",
+    "why": "Altria and Japan Tobacco raised their proposal to 40 pounds a share (about 30.2bn pounds), called it best and final, and now have until Jan 15. Imperial jumped about 4.9%, but MO is only +0.5% after hours, so the financing terms are still new information for MO."
+   }
+  ]
+ },
+ "earnings": [],
+ "flowNote": "No session today. On Thursday's half day money went into software (IGV +1.25%), communication (+1.21%), real estate (+1.19%), financials (+1.04%), health care (+0.96%) and energy (+0.88% even with oil down), a broad, holiday-thin bid. It left chips only (SMH -0.67%) as the chip bill and China's threat weighed; tech (XLK +0.45%) lagged. Over 5 days communication (+6.2%) and energy (+5.8%) lead and chips (-4.2%) are last. The table's premarket column is Thursday's after-hours against Wednesday's close.",
+ "inPlay": [],
+ "swings": [],
+ "dropped": [
+  {
+   "symbol": "DLTR",
+   "why": "Options fail the liquidity check (Jan 15 ATM spread ~17%, open interest 10). Closed 147.31, between 139.77 and 156.25, no new catalyst."
+  }
+ ],
+ "snapshot": {
+  "focus": [
+   "Markets closed for Christmas; next session Monday Dec 28 (full day); closed Jan 1",
+   "Thursday half day: SPY ~739.30 (+0.7%), QQQ +0.5%, VIX 14.82; mood at extreme greed (79)",
+   "Trump to sign the chip export bill; China vows 'resolute countermeasures', rare-earth ban an option",
+   "Rare earths bid again: Chinese miners rally overnight; MP +3.4% after hours at 42.99",
+   "Altria/JT raise Imperial bid to 40p-a-share best and final; firm-offer deadline Jan 15",
+   "Fed minutes Wed Dec 30; January hike ~83-85% priced; 10-year 5.03%, WTI 80.58"
+  ],
+  "bigPicture": [
+   "Bad news keeps getting absorbed: hotter PCE, S&P's Nvidia rating cut and now a signed chip bill haven't stopped the rally; the mood went from 27 to 79 in eight sessions.",
+   "Chips are the exception: SMH -4.2% in 5 days while every other sector ETF is up, because the US-China chip fight is the one risk still open.",
+   "Rates are the ceiling: the 10-year at 5.03% and a January hike ~85% priced keep small caps (IWM -0.3% in a month) and rate-sensitive names from leading.",
+   "Year-end flows favour this year's tech and software rebound (IGV +10.4%, XLC +12% in a month) over staples (-3.6%) and materials (-2.9%)."
+  ],
+  "takeaway": "Nothing trades today. The market goes into Monday long, calm and lightly hedged, with one open risk: what China does about the chip bill. Watch Monday's first 15 minutes in chips against Thursday's lows before trusting any break. Greed means don't chase, not short it."
+ },
+ "sectors": [
+  {
+   "sector": "AI chips and memory",
+   "tone": "Under pressure from the bill",
+   "bias": "down",
+   "text": "The only sector ETF down Thursday (SMH -0.67%, -4.2% in 5 days). Trump will sign the export bill and China promises countermeasures; MU and AMD -1.3%, ASML -1.5%, NVDA +0.7%. The size of China's reply decides the next leg.",
+   "names": [
+    "NVDA",
+    "MU",
+    "AMD",
+    "AVGO",
+    "ASML",
+    "TSM"
+   ]
+  },
+  {
+   "sector": "AI cloud",
+   "tone": "Year-end bid",
+   "bias": "up",
+   "text": "Megacaps led Thursday: MSFT +1.1%, ORCL +1.1% after hours (closed +1.8%), META and GOOGL +0.8%; communication +6.2% in 5 days. AMZN +0.2%. No company news of note; the bid is year-end flows.",
+   "names": [
+    "MSFT",
+    "ORCL",
+    "META",
+    "GOOGL",
+    "AMZN"
+   ]
+  },
+  {
+   "sector": "AI infrastructure",
+   "tone": "Steady",
+   "bias": "mixed",
+   "text": "Industrials (+0.65%) and utilities (+0.78%) rose with the market Thursday on no news of their own; industrials +3.7% in 5 days. Power and hardware names wait for January's capex reads.",
+   "names": [
+    "VRT",
+    "VST",
+    "CEG",
+    "DELL",
+    "ANET"
+   ]
+  },
+  {
+   "sector": "AI software",
+   "tone": "Leading the rebound",
+   "bias": "up",
+   "text": "IGV +1.25% Thursday, the top sector, and +10.4% in a month. PLTR -0.2% near its highs (daily RSI 68); CRM is still deeply oversold on the daily chart (RSI 26.7). Software is the side of AI the chip bill doesn't touch.",
+   "names": [
+    "PLTR",
+    "ORCL",
+    "CRM",
+    "NOW",
+    "PANW"
+   ]
+  },
+  {
+   "sector": "Oil and gas",
+   "tone": "Holding without oil",
+   "bias": "mixed",
+   "text": "XLE +0.88% Thursday and +5.8% in 5 days even as WTI fell 0.9% to 80.58 and Brent sits at 87.78. No new Iran or supply headline overnight, so the stocks are running ahead of the oil price.",
+   "names": [
+    "XOM",
+    "CVX",
+    "COP",
+    "OXY"
+   ]
+  },
+  {
+   "sector": "Rare earths",
+   "tone": "Retaliation premium back",
+   "bias": "up",
+   "text": "One day after the truce took the ban premium out, China's threat put it back: Chinese miners rallied overnight and MP is 42.99 after hours (+3.4%), +25% in 5 days. A ban would be the biggest single catalyst for the group.",
+   "names": [
+    "MP",
+    "USAR",
+    "CRML"
+   ]
+  }
+ ],
+ "likelyMovers": [
+  {
+   "symbol": "NVDA",
+   "sector": "AI chips",
+   "tailwind": "The chip bill Trump says he will sign; China's promised countermeasures; S&P's rating cut still hangs over it.",
+   "momentum": "Thu +0.7% to 141.83; 5d +3.0%, 20d -5.0%; ~0.8% above the 20 EMA, ~12% under the 50 EMA; daily RSI 47",
+   "up": "China's answer stays verbal and it clears Thursday's 143.57 high.",
+   "down": "Opens or falls under Thursday's 139.88 low."
+  },
+  {
+   "symbol": "MU",
+   "sector": "AI memory",
+   "tailwind": "Most exposed big name to a Chinese response; memory pricing stories for 2027 on the other side.",
+   "momentum": "Thu -1.3% to 760.19, low in the last minutes; 5d -11.6%, 20d +26.4%; at the 20 EMA, ~3.6% under the 50 EMA",
+   "up": "Reclaims Thursday's 783.35 high.",
+   "down": "Loses Thursday's 755.28 low."
+  },
+  {
+   "symbol": "MP",
+   "sector": "Rare earths",
+   "tailwind": "China weighing a rare-earth export ban in reply to the chip bill; Chinese peers rallied overnight.",
+   "momentum": "42.99 after hours (+3.4%); 5d +25.2%, 20d +17.7%; ~11.6% above the 20 EMA; rel vol 2.2; daily RSI 63",
+   "up": "Holds above Thursday's 41.90 high after the open.",
+   "down": "Falls back under 41.56 (Thursday's close), then 36.80 (Thursday's low). Holiday option spreads ~27%."
+  },
+  {
+   "symbol": "AMD",
+   "sector": "AI chips",
+   "tailwind": "Named by Reuters among the companies the bill could hurt; -1.3% Thursday after the signing news.",
+   "momentum": "Thu 481.10; 5d -5.1%, 20d +18.5%; ~2.9% above the 20 EMA, at the 50 EMA; daily RSI 52",
+   "up": "Clears Thursday's 492.17 high.",
+   "down": "Loses Thursday's 478.03 low and the 50 EMA."
+  },
+  {
+   "symbol": "ORCL",
+   "sector": "AI cloud",
+   "tailwind": "Year-end tech rebound: +1.8% Thursday, holding gains after hours; software +10.4% in a month.",
+   "momentum": "Thu close 120.04 (after hours 119.12); 5d flat, 20d +15.6%; ~6.8% above the 20 EMA, ~2.2% above the 50 EMA",
+   "up": "Clears Thursday's 120.81 high.",
+   "down": "Loses Thursday's 118.90 low."
+  },
+  {
+   "symbol": "AVGO",
+   "sector": "AI chips",
+   "tailwind": "Reports that Michael Burry bought it; Reuters names Broadcom among the bill's possible losers.",
+   "momentum": "Thu 398.38; 5d +2.4%, 20d +32.4%; ~10% above the 20 EMA, ~14% above the 50 EMA; daily RSI 66 (extended: don't chase)",
+   "up": "Clears Thursday's 401.18 high.",
+   "down": "Loses Thursday's 396.32 low."
+  },
+  {
+   "symbol": "ASML",
+   "sector": "Chip equipment",
+   "tailwind": "The bill pushes allies (the Netherlands) to tighten equipment sales to China; -1.5% Thursday.",
+   "momentum": "Thu 1344.54; 5d -3.7%; ~1% under the 20 EMA, ~6.3% under the 50 EMA; daily RSI 47",
+   "up": "Reclaims Thursday's 1363.46 high.",
+   "down": "Loses Thursday's 1334.28 low. Thin options."
+  },
+  {
+   "symbol": "MO",
+   "sector": "Consumer staples",
+   "tailwind": "Imperial Brands proposal raised to 40p a share, best and final; firm offer due by Jan 15.",
+   "momentum": "77.82 after hours (+0.5%); 5d +2.2%; ~1.3% above the 20 EMA, ~2.6% above the 50 EMA",
+   "up": "A firm offer with terms the market likes, holding above 77.50 (Thursday's high).",
+   "down": "Financing worries; loses 76.67 (Thursday's low)."
+  },
+  {
+   "symbol": "TSLA",
+   "sector": "Autos / robotaxi",
+   "tailwind": "Q4 deliveries due in early January (about 479,600 expected, per Motley Fool); Cybercab liability questions.",
+   "momentum": "Thu 393.52; 5d +4.7%, 20d +3.5%; ~2.8% above the 20 EMA, ~3.4% above the 50 EMA",
+   "up": "Clears Thursday's 399.50 high.",
+   "down": "Loses Thursday's 393.00 low."
+  },
+  {
+   "symbol": "META",
+   "sector": "AI cloud / ads",
+   "tailwind": "Strongest megacap trend; communication +12% in a month.",
+   "momentum": "Thu 736.89; 5d +4.7%, 20d +20.8%; ~8.1% above the 20 EMA, ~11.3% above the 50 EMA; daily RSI 68 (extended: don't chase)",
+   "up": "Clears Thursday's 744.64 high.",
+   "down": "Loses Thursday's 729.51 low."
+  }
+ ]
 }
