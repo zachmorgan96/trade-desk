@@ -1,136 +1,146 @@
 {
  "version": 1,
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "slot": "close",
  "slotLabel": "Close review",
  "time": "16:35",
- "generated": "2026-12-28T16:35:46.246688-05:00",
+ "generated": "2026-12-29T16:35:54.557516-05:00",
  "prices": [
   {
    "name": "VIX",
-   "last": "15.43",
-   "change": "▲ +0.61 (+4.12%) · open -8.54%",
+   "last": "15.55",
+   "change": "▲ +0.12 (+0.78%) · open -0.77%",
    "asOf": "4:15 PM ET"
   },
   {
    "name": "US10 (10-yr note futures)",
-   "last": "105.91",
-   "change": "▲ +0.02 (+0.01%) · open -0.04%",
-   "asOf": "4:25 PM ET"
+   "last": "105.67",
+   "change": "▼ -0.19 (-0.18%) · open -0.03%",
+   "asOf": "4:24 PM ET"
   },
   {
    "name": "US10Y yield",
-   "last": "5.036%",
-   "change": "▲ +0.008 (+0.16%)",
+   "last": "5.064%",
+   "change": "▲ +0.028 (+0.56%)",
    "asOf": "2:55 PM ET"
   },
   {
    "name": "Crude oil (WTI)",
-   "last": "80.22",
-   "change": "▼ -0.71 (-0.88%) · open -0.72%",
+   "last": "78.74",
+   "change": "▼ -1.15 (-1.44%) · open -1.59%",
    "asOf": "4:25 PM ET"
   },
   {
    "name": "SPY",
-   "last": "738.90",
-   "change": "▼ -1.33 (-0.18%) · open +0.32%",
-   "asOf": "4:35 PM ET"
+   "last": "735.98",
+   "change": "▼ -2.60 (-0.35%) · open -0.23%",
+   "asOf": "4:33 PM ET"
   },
   {
    "name": "QQQ",
-   "last": "679.03",
-   "change": "▼ -1.81 (-0.27%) · open +0.44%",
+   "last": "674.38",
+   "change": "▼ -4.29 (-0.63%) · open -0.31%",
    "asOf": "4:35 PM ET"
   }
  ],
  "events": [],
  "macro": [
   {
-   "source": "Investing.com",
-   "time": "3:18 PM",
-   "text": "US removes Chinese memory maker CXMT from the Pentagon's list of Chinese military companies, a notice shows.",
-   "url": "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896"
+   "source": "Yahoo Finance",
+   "time": "4:11 PM",
+   "text": "Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower; Treasury yields rise (10-year 5.064%).",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
   },
   {
    "source": "MarketWatch",
-   "time": "3:59 PM",
-   "text": "Trump calls the Fed America's biggest enemy; he cannot stop the rate hikes.",
-   "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
-  },
-  {
-   "source": "MarketWatch",
-   "time": "3:55 PM",
-   "text": "Natural gas tumbles on a mild weather outlook; Cuba shipping risks raise supply-glut fears.",
-   "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories"
+   "time": "4:12 PM",
+   "text": "Dow and S&P 500 see their first 'death crosses' since April 2025.",
+   "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
   },
   {
    "source": "Investing.com",
-   "time": "2:00 PM",
-   "text": "S&P/Case-Shiller home prices and a Treasury auction among key data due Tuesday.",
-   "url": "https://www.investing.com/news/stock-market-news/spcaseshiller-home-prices-and-treasury-auction-among-key-data-due-tuesday-93CH-5104997"
+   "time": "4:00 PM",
+   "text": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters.",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-faces-rising-chip-competition-as-customers-weigh-google-and-amd--reuters-5106477"
   }
  ],
  "bigNames": [
   {
-   "symbol": "ORCL",
-   "move": "-2.0%",
-   "text": "Oracle says it replaced contracts a chip rule removed from its $638B backlog (headline only); stock stayed red on the FT's OpenAI report.",
-   "source": "GuruFocus via Yahoo Finance",
-   "time": "3:38 PM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-says-replaced-contracts-chip-203804080.html"
-  },
-  {
-   "symbol": "MU / NVDA / AMD",
-   "move": "-2.0% / -0.2% / +0.3%",
-   "text": "US removes CXMT from the Pentagon's Chinese-military list; chips were already rallying into the close (SMH +0.7%).",
-   "source": "Investing.com",
-   "time": "3:18 PM",
-   "url": "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896"
-  },
-  {
-   "symbol": "AMD",
-   "move": "+0.3%",
-   "text": "Reports weigh AMD's up-to-6GW OpenAI deal against OpenAI's reported Q4 miss, and the Jan 1 export rules against its forecast.",
+   "symbol": "MU",
+   "move": "-4.5%",
+   "text": "Micron falls on a softer memory-price outlook as the Pentagon delists China rival CXMT (headline only); led chips lower.",
    "source": "TIKR via Yahoo Finance",
-   "time": "3:50 PM",
-   "url": "https://finance.yahoo.com/technology/ai/articles/money-openai-reported-q4-miss-205020182.html"
+   "time": "4:17 PM",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-falls-5-softer-memory-211953921.html"
+  },
+  {
+   "symbol": "NVDA / AMD / GOOGL",
+   "move": "-1.2% / -1.5% / -1.6%",
+   "text": "Reuters: Nvidia faces rising chip competition as customers weigh Google and AMD.",
+   "source": "Investing.com",
+   "time": "4:00 PM",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-faces-rising-chip-competition-as-customers-weigh-google-and-amd--reuters-5106477"
+  },
+  {
+   "symbol": "GOOGL",
+   "move": "-1.6%",
+   "text": "Alphabet discloses a cyber breach at a Google Cloud testing environment hosting Gemini models (headline; the stock's low came earlier, 11:05).",
+   "source": "MT Newswires via Yahoo Finance",
+   "time": "3:29 PM",
+   "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-discloses-cyber-breach-google-202947420.html"
+  },
+  {
+   "symbol": "SPY / DIA",
+   "move": "-0.3%",
+   "text": "The Dow and S&P 500 post their first 'death crosses' (50-day under 200-day) since April 2025.",
+   "source": "MarketWatch",
+   "time": "4:12 PM",
+   "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
   }
  ],
- "read": "The morning expected a mild risk-off rotation out of chips; the dip was bought instead. SPY set its low at 9:40, broke its 30-minute range up at 10:15 and held, closing -0.21% (+0.28% from the open). NVDA and INTC calls sides triggered (NVDA reached 141.83); ORCL chopped, short of 118.90. Chips led a late leg from 13:30 (SMH +0.7%); software, communication and TSLA lagged. No red event tomorrow; Fed minutes Wed 2 p.m.",
- "tomorrow": [],
+ "read": "No morning brief was published today, so no setups to grade. SPY gapped -0.12% (filled 9:35), peaked 738.67 at 9:35, broke its 30-min range down at 10:15 and held, low 734.55 at 13:40, close -0.32%: a chop day. Chips sold all day (SMH -1.7%, MU -4.5%) with a push into the close; money went to energy (XLE +1.3%) and software (IGV +0.5%). Next red event: Fed minutes Wed 2 p.m.",
+ "tomorrow": [
+  {
+   "time": "2:00 PM",
+   "currency": "USD",
+   "event": "FOMC Meeting Minutes",
+   "forecast": "",
+   "previous": ""
+  }
+ ],
  "readthroughNext": [],
  "sentiment": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "score": 75,
   "mood": "Extreme greed",
   "readings": [
    {
     "name": "S&P 500 RSI (14-day)",
-    "value": "56",
+    "value": "55",
     "tone": "calm",
     "note": "middle of its range"
    },
    {
     "name": "VIX (fear index)",
-    "value": "15.4",
+    "value": "15.6",
     "tone": "calm",
     "note": "ordinary"
    },
    {
     "name": "Fear curve (VIX vs 3-month VIX)",
-    "value": "0.85",
+    "value": "0.84",
     "tone": "calm",
     "note": "below 1.00: no rush for protection"
    },
    {
     "name": "Big stocks under their 20-day average",
-    "value": "28%",
+    "value": "36%",
     "tone": "calm",
     "note": "a mixed market"
    },
    {
     "name": "Junk bonds vs Treasuries, 10 days",
-    "value": "+1.3%",
+    "value": "+1.9%",
     "tone": "calm",
     "note": "no stress in lending"
    }
@@ -139,10 +149,6 @@
   "usual": "On an ordinary day it was higher five days later 58% of the time.",
   "live": "",
   "trail": [
-   [
-    "2026-11-13",
-    56
-   ],
    [
     "2026-11-16",
     43
@@ -258,14 +264,13 @@
    [
     "2026-12-28",
     75
+   ],
+   [
+    "2026-12-29",
+    75
    ]
   ],
   "history": [
-   [
-    "2025-12-26",
-    73,
-    690.31
-   ],
    [
     "2025-12-29",
     70,
@@ -1520,6 +1525,11 @@
     "2026-12-28",
     75,
     738.58
+   ],
+   [
+    "2026-12-29",
+    75,
+    736.27
    ]
   ],
   "moods": [
@@ -1545,7 +1555,7 @@
    },
    {
     "mood": "Neutral",
-    "days": 320,
+    "days": 319,
     "stretches": 31,
     "up5": 55,
     "mid5": 0.4,
@@ -1555,12 +1565,12 @@
    },
    {
     "mood": "Greed",
-    "days": 482,
+    "days": 483,
     "stretches": 23,
     "up5": 60,
     "mid5": 0.5,
     "mid10": 0.6,
-    "liveDays": 1,
+    "liveDays": 2,
     "liveUp5": 100
    },
    {
@@ -1574,8 +1584,8 @@
   ],
   "bounceOn": false,
   "washed": [],
-  "read": "The mood eased from 79 to 75, still extreme greed. Three bad headlines (chip law, the FT's OpenAI report, the Cuba strike) were bought where they should have hurt most: SMH opened -1.5% at 441.98 and closed +0.7%; NVDA went from 137.83 at the open to flat; INTC +2.4%. Bad news that stops pushing chips down says sellers there are finished for now. The OpenAI story did not wash out: ORCL -1.9%, ARKK -1.5%, communication -0.9%.",
-  "positioned": "Still long and lightly hedged: VIX 15.43 (up on the day, 8.5% under its open), fear curve 0.85, junk bonds firm. Chip dip buyers were rewarded again, so the crowd leans on China's reply staying verbal. Money rotated inside tech (into chips, out of software, communication, TSLA) rather than out of stocks.",
-  "surprise": "A concrete Chinese step before the law takes effect Jan 1 would catch a crowd that just bought the chip dip; the first sign would be SMH back under today's 440.56 low and NVDA under 137.83. On rates, Fed minutes Wed 2 p.m. that talk of a bigger or longer hike path would be new information for a market that priced only January."
+  "read": "Mood held at 75, but big stocks under their 20-day average rose from 28% to 36%. Monday's chip dip-buying did not carry over: with no big new headline in the morning, SMH slid from 451.08 at 9:35 to 442.55 at 15:50 (-1.7%) and MU fell 4.5% (late headlines: softer memory prices). Selling into a quiet tape with the 10-year above 5.06% looks like year-end position-cutting, not new information. SPY barely moved (-0.3%, range 0.4x usual).",
+  "positioned": "Still long and lightly hedged: VIX 15.55, fear curve 0.84, junk bonds firm. Money rotated within stocks: out of chips, communication and Oracle, into energy (XLE +1.3% despite WTI -1.4%), software (IGV +0.5%) and health care.",
+  "surprise": "SMH under Monday's 440.56 low (it closed 444.12) would trap Monday's chip dip buyers. Fed minutes Wed 2 p.m. pointing to more or longer hikes would hit a market with the 10-year at 5.06% and VIX near 15.5. Washed-out bounce list for tomorrow: OFF."
  }
 }
