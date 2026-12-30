@@ -1,159 +1,157 @@
 {
  "version": 2,
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "briefs": [
   {
    "version": 1,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "slot": "close",
    "slotLabel": "Close review",
-   "time": "16:35",
-   "generated": "2026-12-29T16:35:54.557516-05:00",
+   "time": "16:36",
+   "generated": "2026-12-30T16:36:00.988532-05:00",
    "prices": [
     {
      "name": "VIX",
-     "last": "15.55",
-     "change": "▲ +0.12 (+0.78%) · open -0.77%",
+     "last": "16.82",
+     "change": "▲ +1.27 (+8.17%) · open +6.79%",
      "asOf": "4:15 PM ET"
     },
     {
      "name": "US10 (10-yr note futures)",
-     "last": "105.67",
-     "change": "▼ -0.19 (-0.18%) · open -0.03%",
-     "asOf": "4:24 PM ET"
+     "last": "105.75",
+     "change": "▲ +0.05 (+0.04%)",
+     "asOf": "?"
     },
     {
      "name": "US10Y yield",
-     "last": "5.064%",
-     "change": "▲ +0.028 (+0.56%)",
+     "last": "5.056%",
+     "change": "▼ -0.008 (-0.16%)",
      "asOf": "2:55 PM ET"
     },
     {
      "name": "Crude oil (WTI)",
-     "last": "78.74",
-     "change": "▼ -1.15 (-1.44%) · open -1.59%",
-     "asOf": "4:25 PM ET"
+     "last": "77.07",
+     "change": "▼ -1.86 (-2.36%)",
+     "asOf": "?"
     },
     {
      "name": "SPY",
-     "last": "735.98",
-     "change": "▼ -2.60 (-0.35%) · open -0.23%",
-     "asOf": "4:33 PM ET"
+     "last": "729.82",
+     "change": "▼ -6.45 (-0.88%) · open -0.90%",
+     "asOf": "4:35 PM ET"
     },
     {
      "name": "QQQ",
-     "last": "674.38",
-     "change": "▼ -4.29 (-0.63%) · open -0.31%",
+     "last": "669.64",
+     "change": "▼ -5.08 (-0.75%) · open -0.99%",
      "asOf": "4:35 PM ET"
     }
    ],
-   "events": [],
-   "macro": [
-    {
-     "source": "Yahoo Finance",
-     "time": "4:11 PM",
-     "text": "Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower; Treasury yields rise (10-year 5.064%).",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
-    },
-    {
-     "source": "MarketWatch",
-     "time": "4:12 PM",
-     "text": "Dow and S&P 500 see their first 'death crosses' since April 2025.",
-     "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
-    },
-    {
-     "source": "Investing.com",
-     "time": "4:00 PM",
-     "text": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters.",
-     "url": "https://www.investing.com/news/stock-market-news/nvidia-faces-rising-chip-competition-as-customers-weigh-google-and-amd--reuters-5106477"
-    }
-   ],
-   "bigNames": [
-    {
-     "symbol": "MU",
-     "move": "-4.5%",
-     "text": "Micron falls on a softer memory-price outlook as the Pentagon delists China rival CXMT (headline only); led chips lower.",
-     "source": "TIKR via Yahoo Finance",
-     "time": "4:17 PM",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-falls-5-softer-memory-211953921.html"
-    },
-    {
-     "symbol": "NVDA / AMD / GOOGL",
-     "move": "-1.2% / -1.5% / -1.6%",
-     "text": "Reuters: Nvidia faces rising chip competition as customers weigh Google and AMD.",
-     "source": "Investing.com",
-     "time": "4:00 PM",
-     "url": "https://www.investing.com/news/stock-market-news/nvidia-faces-rising-chip-competition-as-customers-weigh-google-and-amd--reuters-5106477"
-    },
-    {
-     "symbol": "GOOGL",
-     "move": "-1.6%",
-     "text": "Alphabet discloses a cyber breach at a Google Cloud testing environment hosting Gemini models (headline; the stock's low came earlier, 11:05).",
-     "source": "MT Newswires via Yahoo Finance",
-     "time": "3:29 PM",
-     "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-discloses-cyber-breach-google-202947420.html"
-    },
-    {
-     "symbol": "SPY / DIA",
-     "move": "-0.3%",
-     "text": "The Dow and S&P 500 post their first 'death crosses' (50-day under 200-day) since April 2025.",
-     "source": "MarketWatch",
-     "time": "4:12 PM",
-     "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
-    }
-   ],
-   "read": "No morning brief was published today, so no setups to grade. SPY gapped -0.12% (filled 9:35), peaked 738.67 at 9:35, broke its 30-min range down at 10:15 and held, low 734.55 at 13:40, close -0.32%: a chop day. Chips sold all day (SMH -1.7%, MU -4.5%) with a push into the close; money went to energy (XLE +1.3%) and software (IGV +0.5%). Next red event: Fed minutes Wed 2 p.m.",
-   "tomorrow": [
+   "events": [
     {
      "time": "2:00 PM",
      "currency": "USD",
      "event": "FOMC Meeting Minutes",
+     "actual": "",
      "forecast": "",
      "previous": ""
     }
    ],
+   "macro": [
+    {
+     "source": "Investing.com",
+     "time": "4:09 PM",
+     "text": "Wall Street ends lower on SpaceX and hawkish Fed minutes; S&P 500 -0.9%, Nasdaq -0.8%, Dow -1%, chips -1.5%, VIX 16.81; Santa rally under threat.",
+     "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941"
+    },
+    {
+     "source": "FT Markets",
+     "time": "4:14 PM",
+     "text": "US stocks slip after Fed minutes hint at further rate rises.",
+     "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1"
+    },
+    {
+     "source": "MarketWatch",
+     "time": "2:42 PM",
+     "text": "Fed officials backed more aggressive rate hikes in 2027 after the inflation fight 'stalled' (minutes).",
+     "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
+    },
+    {
+     "source": "MarketWatch",
+     "time": "2:41 PM",
+     "text": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001.",
+     "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories"
+    }
+   ],
+   "bigNames": [
+    {
+     "symbol": "SPACEX",
+     "move": "-2.3%",
+     "text": "NYT: SpaceX used Anthropic's Claude to help train Grok and access was cut; Musk says he suspended it and the dispute is resolved. (Claude is built by Anthropic.)",
+     "source": "Investing.com",
+     "time": "4:09 PM",
+     "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941"
+    },
+    {
+     "symbol": "ORCL / AVGO",
+     "move": "-1.6% / -1.2%",
+     "text": "The Information: Broadcom will lend Oracle about $16 billion to buy Broadcom chips for OpenAI data centers, adding to AI-financing worries.",
+     "source": "Moby via Yahoo Finance",
+     "time": "1:19 PM",
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-lend-oracle-15-7-181905362.html"
+    },
+    {
+     "symbol": "PLTR",
+     "move": "+2.1%",
+     "text": "Palantir rose against the tape; an analyst sees Pentagon AI revenue doubling in 2027 (headline only).",
+     "source": "MarketWatch",
+     "time": "3:11 PM",
+     "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories"
+    }
+   ],
+   "read": "No morning brief today, so no setups to grade. SPY opened flat (736.42), peaked 736.98 at 9:45, broke its 30-min range down at 10:30 and held, slid all day to 726.93 at 14:40 (Fed minutes added the last leg), closed 729.58, -0.91%. Money left chips (SMH -1.5%), comms and small caps; went to software (IGV +0.9%). SPY closed under yesterday's 734.55 low. No red event tomorrow.",
+   "tomorrow": [],
    "readthroughNext": [],
    "sentiment": {
-    "asOf": "2026-12-29",
-    "score": 75,
-    "mood": "Extreme greed",
+    "asOf": "2026-12-30",
+    "score": 66,
+    "mood": "Greed",
     "readings": [
      {
       "name": "S&P 500 RSI (14-day)",
-      "value": "55",
+      "value": "51",
       "tone": "calm",
       "note": "middle of its range"
      },
      {
       "name": "VIX (fear index)",
-      "value": "15.6",
+      "value": "16.8",
       "tone": "calm",
       "note": "ordinary"
      },
      {
       "name": "Fear curve (VIX vs 3-month VIX)",
-      "value": "0.84",
+      "value": "0.88",
       "tone": "calm",
       "note": "below 1.00: no rush for protection"
      },
      {
       "name": "Big stocks under their 20-day average",
-      "value": "36%",
+      "value": "54%",
       "tone": "calm",
       "note": "a mixed market"
      },
      {
       "name": "Junk bonds vs Treasuries, 10 days",
-      "value": "+1.9%",
+      "value": "+1.8%",
       "tone": "calm",
       "note": "no stress in lending"
      }
     ],
-    "past": "The last five years had this mood on 250 days in 27 separate stretches: the S&P 500 fund was higher five days later 57% of the time (middle result +0.2% after five days, +0.5% after ten).",
+    "past": "The last five years had this mood on 484 days in 23 separate stretches: the S&P 500 fund was higher five days later 60% of the time (middle result +0.5% after five days, +0.6% after ten).",
     "usual": "On an ordinary day it was higher five days later 58% of the time.",
-    "live": "",
+    "live": "Since this gauge started (24 Nov 2026), this mood on 3 days in 1 separate stretch: the S&P 500 fund was higher five days later 100% of the time (middle result +0.7% after five days).",
     "trail": [
-     ["2026-11-16",43],
      ["2026-11-17",34],
      ["2026-11-18",36],
      ["2026-11-19",27],
@@ -182,10 +180,10 @@
      ["2026-12-23",71],
      ["2026-12-24",79],
      ["2026-12-28",75],
-     ["2026-12-29",75]
+     ["2026-12-29",75],
+     ["2026-12-30",66]
     ],
     "history": [
-     ["2025-12-29",70,687.85],
      ["2025-12-30",70,687.01],
      ["2025-12-31",66,681.92],
      ["2026-01-02",69,683.17],
@@ -436,7 +434,8 @@
      ["2026-12-23",71,734.44],
      ["2026-12-24",79,740.23],
      ["2026-12-28",75,738.58],
-     ["2026-12-29",75,736.27]
+     ["2026-12-29",75,736.27],
+     ["2026-12-30",66,729.61]
     ],
     "moods": [
      {
@@ -451,11 +450,11 @@
      },
      {
       "mood": "Fear",
-      "days": 118,
+      "days": 117,
       "stretches": 18,
       "up5": 52,
-      "mid5": 0.1,
-      "mid10": 0.9,
+      "mid5": 0.2,
+      "mid10": 1.0,
       "liveDays": 7,
       "liveUp5": 86
      },
@@ -471,12 +470,12 @@
      },
      {
       "mood": "Greed",
-      "days": 483,
+      "days": 484,
       "stretches": 23,
       "up5": 60,
       "mid5": 0.5,
       "mid10": 0.6,
-      "liveDays": 2,
+      "liveDays": 3,
       "liveUp5": 100
      },
      {
@@ -490,11 +489,11 @@
     ],
     "bounceOn": false,
     "washed": [],
-    "read": "Mood held at 75, but big stocks under their 20-day average rose from 28% to 36%. Monday's chip dip-buying did not carry over: with no big new headline in the morning, SMH slid from 451.08 at 9:35 to 442.55 at 15:50 (-1.7%) and MU fell 4.5% (late headlines: softer memory prices). Selling into a quiet tape with the 10-year above 5.06% looks like year-end position-cutting, not new information. SPY barely moved (-0.3%, range 0.4x usual).",
-    "positioned": "Still long and lightly hedged: VIX 15.55, fear curve 0.84, junk bonds firm. Money rotated within stocks: out of chips, communication and Oracle, into energy (XLE +1.3% despite WTI -1.4%), software (IGV +0.5%) and health care.",
-    "surprise": "SMH under Monday's 440.56 low (it closed 444.12) would trap Monday's chip dip buyers. Fed minutes Wed 2 p.m. pointing to more or longer hikes would hit a market with the 10-year at 5.06% and VIX near 15.5. Washed-out bounce list for tomorrow: OFF."
+    "read": "Mood slipped from 75 to 66; big stocks under their 20-day average jumped from 36% to 54%. The selling began well before the Fed minutes: SPY slid from 735.8 at 10:00 to 728.8 at 14:00 on chip, Alphabet and Oracle-financing worries. The hawkish minutes (almost all officials saw more hikes as likely) added only a short leg to 726.93 at 14:40, then SPY recovered to 729.6, and the 10-year eased to 5.056%. Hawkish news that barely moved yields reads as expected; the damage was year-end position-cutting in the AI trade.",
+    "positioned": "Mostly long, starting to hedge: VIX +8% to 16.82, but the fear curve (0.88) and junk bonds (+1.8% in 10 days) show no rush for protection. Money left chips (SMH -1.5%, NVDA -2.5%), comms (XLC -1.3%, META -2.4%) and small caps (IWM -1.6%); only software (IGV +0.9%, PLTR +2.1%) and Tesla (+0.9%) drew money.",
+    "surprise": "A firm last session of the year: SPY back above yesterday's 734.55 low would show today was year-end cleanup, not a new trend. The other way: SMH under today's 433.95 low with VIX through 17 would mean the hedging is just starting."
    }
   }
  ],
- "updated": "2026-12-29T16:38:04.265488-05:00"
+ "updated": "2026-12-30T16:38:15.886137-05:00"
 }
