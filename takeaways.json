@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T16:39:25.010349-05:00",
+ "updated": "2026-12-31T16:38:18.116659-05:00",
  "source": "Yahoo Finance 5-minute and daily bars; lessons by the close review",
  "types": {
   "trend-up": "Rally all day",
@@ -10,28 +10,28 @@
   "chop": "Chop (up and down, going nowhere)"
  },
  "patterns": {
-  "days": 103,
+  "days": 104,
   "counts": {
    "trend-up": 23,
    "trend-down": 26,
    "reversal-up": 6,
    "reversal-down": 6,
-   "chop": 42
+   "chop": 43
   },
   "rows": [
    {
     "clue": "SPY broke the first 30-min range by 10:30, and SPY and QQQ agreed",
-    "days": 53,
+    "days": 54,
     "counts": {
      "trend-up": 16,
      "trend-down": 15,
      "reversal-up": 2,
      "reversal-down": 2,
-     "chop": 18
+     "chop": 19
     },
-    "trendRate": 58,
-    "chopRate": 34,
-    "followedLeanRate": 51
+    "trendRate": 57,
+    "chopRate": 35,
+    "followedLeanRate": 50
    },
    {
     "clue": "No break of the first 30-min range by 10:30",
@@ -49,17 +49,17 @@
    },
    {
     "clue": "SPY crossed VWAP 3+ times by 10:30",
-    "days": 31,
+    "days": 32,
     "counts": {
      "trend-up": 3,
      "trend-down": 12,
      "reversal-up": 2,
      "reversal-down": 3,
-     "chop": 11
+     "chop": 12
     },
-    "trendRate": 48,
-    "chopRate": 35,
-    "followedLeanRate": 35
+    "trendRate": 47,
+    "chopRate": 38,
+    "followedLeanRate": 34
    },
    {
     "clue": "SPY on one side of VWAP all morning (0-1 crosses by 10:30)",
@@ -147,16 +147,16 @@
    },
    {
     "clue": "Broad market: equal-weight S&P keeping up with SPY (within 0.1%)",
-    "days": 63,
+    "days": 64,
     "counts": {
      "trend-up": 11,
      "trend-down": 21,
      "reversal-up": 3,
      "reversal-down": 2,
-     "chop": 26
+     "chop": 27
     },
-    "trendRate": 51,
-    "chopRate": 41,
+    "trendRate": 50,
+    "chopRate": 42,
     "followedLeanRate": 38
    },
    {
@@ -175,17 +175,17 @@
    },
    {
     "clue": "VIX confirming stocks at 10:30 (SPY up with VIX down, or SPY down with VIX up)",
-    "days": 60,
+    "days": 61,
     "counts": {
      "trend-up": 11,
      "trend-down": 19,
      "reversal-up": 1,
      "reversal-down": 2,
-     "chop": 27
+     "chop": 28
     },
-    "trendRate": 50,
-    "chopRate": 45,
-    "followedLeanRate": 37
+    "trendRate": 49,
+    "chopRate": 46,
+    "followedLeanRate": 36
    },
    {
     "clue": "High-impact U.S. news that day",
@@ -641,6 +641,171 @@
   }
  },
  "days": [
+  {
+   "measured": {
+    "date": "2026-12-31",
+    "type": "chop",
+    "typeLabel": "Chop (up and down, going nowhere)",
+    "spy": {
+     "open": 728.3,
+     "high": 729.15,
+     "low": 718.71,
+     "close": 723.09,
+     "prevClose": 729.61,
+     "change": -0.894,
+     "openToClose": -0.715,
+     "rangePct": 1.431,
+     "usualRangePct": 1.312,
+     "rangeVsUsual": 1.09,
+     "closeLocation": 0.42,
+     "highAt": "09:30",
+     "lowAt": "12:50",
+     "vwapCrosses": 5,
+     "pctAboveVwapAfter10": 22
+    },
+    "expectedMovePct": 1.06,
+    "actualMoveVsExpected": 0.84,
+    "rangeVsExpected": 1.35,
+    "openingRange": {
+     "high": 729.15,
+     "low": 724.81,
+     "widthPct": 0.595,
+     "widthVsExpected": 0.56,
+     "widthVsUsual": 0.45,
+     "breakout": {
+      "side": "down",
+      "time": "10:25",
+      "held": true
+     }
+    },
+    "gap": {
+     "pct": -0.18,
+     "filled": false,
+     "filledAt": null
+    },
+    "levels": [
+     {
+      "name": "Yesterday's high",
+      "price": 736.98,
+      "touched": false,
+      "result": "not reached"
+     },
+     {
+      "name": "Yesterday's low",
+      "price": 726.93,
+      "touched": true,
+      "result": "broke and closed below"
+     },
+     {
+      "name": "Yesterday's close",
+      "price": 729.61,
+      "touched": false,
+      "result": "not reached"
+     }
+    ],
+    "clues": {
+     "10:00": {
+      "spy": {
+       "last": 727.32,
+       "vsOpen": -0.135,
+       "vsPrevClose": -0.314,
+       "vwap": 726.42,
+       "aboveVwap": true,
+       "vwapCrosses": 1
+      },
+      "qqq": {
+       "last": 667.27,
+       "vsOpen": -0.162,
+       "vsPrevClose": -0.352,
+       "vwap": 666.29,
+       "aboveVwap": true,
+       "vwapCrosses": 1
+      },
+      "rsp": {
+       "last": 214.48,
+       "vsOpen": -0.209,
+       "vsPrevClose": -0.418
+      },
+      "iwm": {
+       "last": 260.6,
+       "vsOpen": -0.424,
+       "vsPrevClose": -0.705
+      },
+      "vix": {
+       "last": 17.37,
+       "vsPrevClose": 3.27
+      },
+      "oil": {
+       "last": 81.0,
+       "vsPrevClose": 6.076
+      },
+      "tnx": {
+       "last": 5.167,
+       "vsPrevClose": 2.195,
+       "bpChange": 11.1
+      },
+      "agree": true,
+      "breadthGap": -0.074
+     },
+     "10:30": {
+      "spy": {
+       "last": 725.2,
+       "vsOpen": -0.426,
+       "vsPrevClose": -0.604,
+       "vwap": 726.33,
+       "aboveVwap": false,
+       "vwapCrosses": 4
+      },
+      "qqq": {
+       "last": 664.04,
+       "vsOpen": -0.645,
+       "vsPrevClose": -0.835,
+       "vwap": 666.09,
+       "aboveVwap": false,
+       "vwapCrosses": 2
+      },
+      "rsp": {
+       "last": 214.02,
+       "vsOpen": -0.422,
+       "vsPrevClose": -0.63
+      },
+      "iwm": {
+       "last": 260.3,
+       "vsOpen": -0.54,
+       "vsPrevClose": -0.821
+      },
+      "vix": {
+       "last": 17.93,
+       "vsPrevClose": 6.599
+      },
+      "oil": {
+       "last": 81.24,
+       "vsPrevClose": 6.391
+      },
+      "tnx": {
+       "last": 5.179,
+       "vsPrevClose": 2.433,
+       "bpChange": 12.3
+      },
+      "agree": true,
+      "breadthGap": 0.004,
+      "orBreak": "down",
+      "gapFilled": false
+     }
+    },
+    "summary": "Chop. SPY closed -0.89% on the day (-0.71% from the open). High-to-low it moved 1.43%, about a normal range (1.1x the last 20 days). It broke the first 30 minutes' range down at 10:25 and that break held into the close. It crossed VWAP 5 times.",
+    "usEvents": null
+   },
+   "written": {
+    "briefLean": "No morning brief was published today; last night's close review saw a long, lightly hedged crowd and named SMH under 433.95 with VIX through 17 as the sign hedging was beginning.",
+    "verdict": "partly",
+    "whatHappened": "SPY gapped -0.18% to 728.30 and set its high of 729.15 in the first five minutes. It broke the 30-minute range (724.81-729.15) down at 10:25 and that break held, made its low of 718.71 at 12:50, then recovered to close 723.09 (-0.89%), crossing VWAP 5 times.",
+    "why": "Oil jumped about 6% and the 10-year yield rose 14 bp to 5.20% on headlines that Trump is weighing new Iran strikes, alongside U.S. strikes on Cuba and a new copper tariff. Breadth weakened (67% of big stocks under their 20-day average); money went to copper, oil and gold and out of airlines, defense, chips and long bonds.",
+    "earliestClue": "By 10:00 oil was already +6.1% and the 10-year +11 bp while IWM led SPY lower; by 10:30 SPY was under VWAP, the opening range had broken down and VIX was +6.6%.",
+    "lesson": "When oil and yields are both sharply higher by 10:00 on a geopolitical headline, expect a down-leaning day, but with no data due a rangebound recovery after the midday low is common: the opening-range break gave the direction, not a runaway trend.",
+    "by": "Close review routine"
+   }
+  },
   {
    "measured": {
     "date": "2026-12-30",
