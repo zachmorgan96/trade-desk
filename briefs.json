@@ -1,25 +1,25 @@
 {
  "version": 2,
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "briefs": [
   {
    "version": 1,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "slot": "close",
    "slotLabel": "Close review",
-   "time": "16:35",
-   "generated": "2026-12-31T16:35:40.360528-05:00",
+   "time": "16:36",
+   "generated": "2027-01-01T16:36:08.127017-05:00",
    "prices": [
     {
      "name": "VIX",
      "last": "17.69",
-     "change": "▲ +0.87 (+5.17%) · open +1.73%",
-     "asOf": "4:15 PM ET"
+     "change": "• +0.00 (+0.00%)",
+     "asOf": "?"
     },
     {
      "name": "US10 (10-yr note futures)",
-     "last": "104.78",
-     "change": "▼ -1.03 (-0.97%)",
+     "last": "104.80",
+     "change": "▼ -1.02 (-0.96%)",
      "asOf": "?"
     },
     {
@@ -30,77 +30,79 @@
     },
     {
      "name": "Crude oil (WTI)",
-     "last": "80.63",
-     "change": "▲ +4.27 (+5.59%)",
+     "last": "80.64",
+     "change": "▲ +4.28 (+5.61%)",
      "asOf": "?"
     },
     {
      "name": "SPY",
-     "last": "722.07",
-     "change": "▼ -7.54 (-1.03%) · open -0.86%",
-     "asOf": "4:35 PM ET"
+     "last": "722.47",
+     "change": "▼ -7.14 (-0.98%) · open -0.80%",
+     "asOf": "7:59 PM ET"
     },
     {
      "name": "QQQ",
-     "last": "661.92",
-     "change": "▼ -7.71 (-1.15%) · open -0.96%",
-     "asOf": "4:35 PM ET"
+     "last": "661.96",
+     "change": "▼ -7.67 (-1.15%) · open -0.96%",
+     "asOf": "7:59 PM ET"
     }
    ],
    "events": [],
    "macro": [
     {
-     "source": "FT Markets",
-     "time": "4:31 PM",
-     "text": "Oil and Treasury yields jump as Trump weighs new strikes on Iran; WTI +5.6% to $80.63, 10-year 5.20% (+14 bp).",
-     "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
+     "source": "AP via Washington Times",
+     "time": "Dec 27",
+     "text": "Trump said he won't sign the chip export control bill but won't block it, so it becomes law on Jan. 1 without his signature.",
+     "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"
     },
     {
      "source": "Investing.com",
-     "time": "4:30 PM",
-     "text": "U.S. stocks lower at close; Dow -0.88%. S&P 500 ends 2026 up about 6% after two straight double-digit years.",
-     "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-088-5109227"
-    },
-    {
-     "source": "FT Markets",
-     "time": "3:31 PM",
-     "text": "Copper surges after Trump imposes new tariff.",
-     "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
+     "time": "2:00 PM",
+     "text": "Manufacturing PMI and the Fed's Barr among economic events due Monday.",
+     "url": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714"
     },
     {
      "source": "Investing.com",
-     "time": "4:24 PM",
-     "text": "Airlines suspend flights to Cuba following U.S. military strikes.",
-     "url": "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5109185"
+     "time": "12:54 PM",
+     "text": "Cisco the best-performing Dow 30 stock of 2026, Nike the worst.",
+     "url": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708"
     }
    ],
    "bigNames": [
     {
-     "symbol": "FCX / COPX",
-     "move": "+12.5% / +7.3%",
-     "text": "Copper surged after Trump imposed a new tariff (FT, headline only).",
-     "source": "FT Markets",
-     "time": "3:31 PM",
-     "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
+     "symbol": "NVDA / AMD / MU",
+     "move": "market closed",
+     "text": "Chip export bill due to become law Jan. 1 without Trump's signature (he said Dec 27 he wouldn't sign or block it); no confirmation found that it took effect.",
+     "source": "AP via Washington Times",
+     "time": "Dec 27",
+     "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"
     },
     {
-     "symbol": "JETS",
-     "move": "-3.6%",
-     "text": "Airlines suspended flights to Cuba after U.S. military strikes, while fuel costs rose with oil.",
-     "source": "Investing.com",
-     "time": "4:24 PM",
-     "url": "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5109185"
+     "symbol": "ORCL / AVGO",
+     "move": "-2.75% / -1.68% Thu",
+     "text": "Oracle and Broadcom line up a $15.7 billion bet on OpenAI (headline only).",
+     "source": "TheStreet",
+     "time": "Fri",
+     "url": "https://finance.yahoo.com/technology/ai/articles/oracle-broadcom-line-15-7-183237547.html"
     },
     {
-     "symbol": "NVDA",
-     "move": "-1.3%",
-     "text": "Nvidia closed 2026 down 28%, erasing $1.3 trillion in value, its worst year since 2022.",
+     "symbol": "CSCO / NKE",
+     "move": "market closed",
+     "text": "Cisco was the best Dow 30 stock of 2026; Nike the worst.",
      "source": "Investing.com",
-     "time": "4:08 PM",
-     "url": "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100"
+     "time": "12:54 PM",
+     "url": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708"
+    },
+    {
+     "symbol": "MRNA",
+     "move": "market closed",
+     "text": "Moderna was easily the best S&P 500 stock of 2026; Fair Isaac topped the losers.",
+     "source": "Investing.com",
+     "time": "11:36 AM",
+     "url": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706"
     }
    ],
-   "read": "No morning brief to compare. SPY opened 728.30 (-0.18%), high 729.15 at the open, broke its 30-min range down at 10:25 and held, low 718.71 at 12:50, close 723.09 (-0.89%). The turn came near 12:50. Money went into copper, oil and gold on Iran, Cuba and tariff headlines, out of airlines, defense, chips and long bonds. Second lower close in a row. Next session Mon Jan 4; no red event tomorrow.",
+   "read": "Markets were closed for New Year's Day and there was no morning brief, so no setups could trigger; Thursday's tape (SPY 718.71 low, 723.09 close; money into copper, oil, gold) is still the last one. News was light: the chip export bill was due to become law without a signature. Watch Monday's first 15 minutes against Thursday's 718.71-729.15 range, with oil and the 10-year. No red event Monday.",
    "tomorrow": [],
    "readthroughNext": [],
    "sentiment": {
@@ -480,11 +482,11 @@
     ],
     "bounceOn": false,
     "washed": [],
-    "read": "The number slipped from 66 to 60 and breadth kept weakening: big stocks under their 20-day average rose from 54% to 67%. This time there was real news: oil +6% and the 10-year +14 bp to 5.20% on reports Trump is weighing new Iran strikes, plus U.S. strikes on Cuba and a copper tariff. Prices took it in an orderly way: SPY fell to 718.71 by 12:50, then won back about 40% of the drop. Money hid in copper, gold and oil rather than fleeing stocks.",
-    "positioned": "Mostly long, hedging more but calmly: VIX +5% to 17.69, fear curve 0.89, junk bonds +1.7% over 10 days. Money went into copper miners (COPX +7.3%, FCX +12.5%), oil (USO +4.6%) and gold (GLD +1.4%); out of airlines (JETS -3.6%), defense (ITA -1.9%), industrials, chips (SMH -1.4%) and long bonds (TLT -1.7%).",
-    "surprise": "A calm Iran weekend: oil back under $77 and the 10-year under 5.06% with SPY above today's 729.15 high would show the selling was year-end positioning. The other way: SPY under 718.71 with VIX through 18 and the fear curve rising toward 1.00 would mean hedging is turning into a rush."
+    "read": "No new close today, so the number is still Thursday's 60. Nothing traded in the U.S., so there is no fresh reaction to read. The two open risks from Thursday, Iran (oil +5.6%, 10-year 5.20%) and the chip export bill, had no new concrete step this run could find; the chip bill was due to become law today without Trump's signature (AP, Dec 27). The holiday tells us nothing new; Monday's open is the first test.",
+    "positioned": "Unchanged from Thursday: mostly long and hedging calmly (VIX 17.69, fear curve 0.89, junk bonds +1.7% over 10 days), money parked in copper, oil and gold and out of airlines, industrials, chips and long Treasuries. Breadth is weak: 67% of big stocks under their 20-day average.",
+    "surprise": "A calm Iran weekend (oil under $77, 10-year under 5.06%, SPY above Thursday's 729.15 high) would say year-end selling was positioning. The other way: an Iran strike over the weekend, SPY opening under 718.71 with VIX through 18 and the fear curve rising toward 1.00, would mean hedging is turning into a rush."
    }
   }
  ],
- "updated": "2026-12-31T16:37:46.434258-05:00"
+ "updated": "2027-01-01T16:37:35.415911-05:00"
 }
